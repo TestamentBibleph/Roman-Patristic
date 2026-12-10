@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roman Patristics</title>
+<meta name="description" content="The Latin Fathers in Latin and English, side by side.">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+@font-face{font-family:"Pagella";src:url(fonts/Pagella-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Pagella";src:url(fonts/Pagella-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Pagella";src:url(fonts/Pagella-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"CinzelDec";src:url(fonts/CinzelDecorative-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"CinzelDec";src:url(fonts/CinzelDecorative-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"CinzelDec";src:url(fonts/CinzelDecorative-ext-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"CinzelDec";src:url(fonts/CinzelDecorative-ext-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--fhead:"CinzelDec","Trajan Pro",Georgia,serif;--ftext:"Pagella","Book Antiqua",Palatino,"Palatino Linotype",Georgia,serif;--fs:18px;--bg:#fbf7ec;--panel:#f1e9d3;--ink:#2a1f2e;--mute:#6b5a70;--pur:#4a2c6d;--gold:#b88a14;--line:#d9ccaa;--on-pur:#f7f0dc;--head:#4a2c6d;--hit:#f3e3a4;--hh:60px;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#170f24;--panel:#221734;--ink:#efe6d0;--mute:#b9a8c9;--pur:#46286b;--gold:#e0b84a;--line:#3d2c58;--on-pur:#f5ecd6;--head:#e6c872;--hit:#4a3270}}
+:root[data-theme="dark"]{--bg:#170f24;--panel:#221734;--ink:#efe6d0;--mute:#b9a8c9;--pur:#46286b;--gold:#e0b84a;--line:#3d2c58;--on-pur:#f5ecd6;--head:#e6c872;--hit:#4a3270}
+*{box-sizing:border-box}html{scroll-padding-top:calc(var(--hh) + 18px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.7 var(--ftext)}
+a{color:var(--head)}button,input,select{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--bg);padding:.4rem;z-index:99}
+.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;min-height:var(--hh);padding:.4rem 1rem .9rem;padding-top:calc(.4rem + env(safe-area-inset-top,0px));background:var(--pur);color:var(--on-pur);border-bottom:3px solid var(--gold)}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-17px;height:14px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='26' height='14' viewBox='0 0 26 14'><path d='M13 1v12M9 5h8' stroke='%23d6b24a' stroke-width='1.6' fill='none'/></svg>") repeat-x center;pointer-events:none}
+.brand{display:flex;align-items:center;gap:.5rem;font-family:var(--fhead);font-weight:700;letter-spacing:.06em;color:var(--on-pur);text-decoration:none;font-size:1.1rem}.brand svg{width:28px;height:28px;color:var(--gold)}.brand small{font-family:var(--ftext);font-weight:400;opacity:.8;letter-spacing:0}
+#sf{display:flex;flex:1;min-width:230px;max-width:520px;gap:.3rem}#q{flex:1;min-width:0;padding:.3rem .6rem;border:1px solid var(--gold);background:var(--bg);color:var(--ink)}#scope{max-width:10rem;padding:.3rem;border:1px solid var(--gold);background:var(--bg);color:var(--ink)}
+#sf button,.tools button,#sidebtn{border:1px solid var(--gold);background:transparent;color:var(--on-pur);cursor:pointer;padding:.25rem .55rem}
+.tools{display:flex;align-items:center;gap:.4rem;font-size:.85rem;flex-wrap:wrap}.tools a{color:var(--on-pur)}.tools label{display:flex;gap:.25rem;align-items:center}
+#modes{display:flex}#modes button{border-radius:0}#modes button[aria-pressed="true"]{background:var(--gold);color:#1d1230}
+#sidebtn{display:none}
+.layout{display:grid;grid-template-columns:330px minmax(0,1fr);margin-top:14px}
+#side{position:sticky;top:calc(var(--hh) + 14px);height:calc(100vh - var(--hh) - 14px);overflow:auto;background:var(--panel);border-right:1px solid var(--line);padding:.6rem .5rem 3rem;font-size:.92rem}
+#side details{margin:0}#side summary{cursor:pointer;padding:.2rem .3rem}#side summary a{text-decoration:none}
+.tg>summary{font-family:var(--fhead);font-size:.78rem;color:var(--gold);letter-spacing:.05em;margin-top:.6rem}.cr{font-size:1rem}
+details.ta{margin-left:.4rem}details.ta>summary{font-weight:700}details.tw{margin-left:.7rem}details.tw>summary{color:var(--mute)}
+a.tu{display:block;padding:.12rem .4rem .12rem 1.2rem;text-decoration:none;color:var(--ink);line-height:1.35}a.tu:hover{background:var(--hit)}
+a.on{background:var(--hit);font-weight:700;border-left:3px solid var(--gold)}
+main{padding:1.2rem 1.6rem 4rem;max-width:74rem;min-width:0}
+h1,h2,h3{font-family:var(--fhead);color:var(--head);letter-spacing:.03em;line-height:1.3}h1{font-size:1.6rem;margin:.3rem 0 .4rem;text-align:center}h2{font-size:1.2rem;margin:1.6rem 0 .4rem;border-bottom:1px solid var(--line)}h2::before{content:"✠ ";color:var(--gold)}h3{font-size:1rem}
+.orn{text-align:center;color:var(--gold);letter-spacing:.7em;margin:.2rem 0 1rem;font-size:.95rem}
+.crumb{font-size:.85rem;color:var(--mute);margin:0}.lead{font-size:1.08rem;text-align:center}.meta,.small{color:var(--mute);font-size:.9rem}.meta{text-align:center}.cnt{color:var(--mute);font-size:.8rem}.tl{text-align:center;font-style:italic;color:var(--mute);margin:.1rem 0}
+.note{border-left:4px solid var(--gold);background:var(--panel);padding:.5rem .8rem;margin:.8rem 0}
+table.cat{width:100%;border-collapse:collapse;font-size:.95rem;margin:.4rem 0}table.cat th,table.cat td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.35rem .5rem}table.cat th{font-family:var(--fhead);font-size:.75rem;color:var(--gold);letter-spacing:.05em}
+ol.toc{columns:2;column-gap:2rem;padding-left:1.4rem}ol.toc li{margin:.15rem 0;break-inside:avoid}
+.inw{display:flex;gap:.4rem;margin:1rem 0}.inw input{flex:1;padding:.35rem .6rem;border:1px solid var(--gold);background:var(--panel)}.inw button{border:1px solid var(--gold);background:var(--pur);color:var(--on-pur);padding:.3rem .9rem;cursor:pointer}
+.dv{margin:1.6rem 0;padding-top:.7rem;border-top:1px solid var(--line)}.dn{margin:0 0 .2rem;font-size:1rem}.dn::before{content:"☩ ";color:var(--gold)}.dn a{text-decoration:none}.dt{font-family:var(--ftext);font-style:normal;color:var(--ink);font-weight:700;letter-spacing:0}.dtl{margin:0 0 .4rem;font-style:italic;color:var(--mute)}
+.cols{display:block}.cols p{margin:.55rem 0;text-align:justify;hyphens:auto}.cols blockquote{margin:.6rem 1.2rem;padding-left:.8rem;border-left:3px solid var(--line);font-style:italic}.sh{font-family:var(--fhead);font-size:.85rem;color:var(--head);margin:1rem 0 .3rem}
+.la{font-size:.97em;border-left:3px solid color-mix(in srgb,var(--gold) 55%,transparent);padding-left:.9rem;margin-top:.6rem}
+.mode-par .cols.two{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}.mode-par .cols.two .la{margin-top:0}
+.mode-en .la{display:none}.mode-la .en{display:none}.mode-la .la,.mode-en .en{border-left:0;padding-left:0}
+.pgm{display:none;font-family:var(--fhead);font-size:.62rem;color:var(--mute);margin:0 .3rem}.showpg .pgm{display:inline}
+.unav{display:flex;justify-content:space-between;gap:1rem;margin:.8rem 0;font-size:.92rem}
+.jump{margin:.6rem 0;background:var(--panel);padding:.4rem .7rem}.jump summary{cursor:pointer}.jump p{margin:.4rem 0;display:flex;flex-wrap:wrap;gap:.25rem .8rem;font-size:.88rem}
+ul.res{list-style:none;padding:0}ul.res li{border-bottom:1px solid var(--line);padding:.45rem 0}ul.res span{color:var(--mute);font-size:.92rem}
+mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit}.flash{animation:fl 2s}@keyframes fl{from{background:var(--hit)}}
+footer{margin-top:2rem;background:var(--pur);color:var(--on-pur);text-align:center;padding:1rem;font-size:.9rem;border-top:3px solid var(--gold)}footer b{font-family:var(--fhead);letter-spacing:.12em;color:var(--gold);font-weight:400}
+@media (max-width:900px){.layout{grid-template-columns:1fr}#side{display:none;position:fixed;inset:calc(var(--hh) + 14px) 0 0 0;height:auto;z-index:25;width:100%}body.sideopen #side{display:block}#sidebtn{display:inline-block}ol.toc{columns:1}main{padding:1rem}.mode-par .cols.two{display:block}.mode-par .cols.two .la{margin-top:.6rem}.tools .hide-m{display:none}}
+@media print{.top,#side,footer,.unav,.jump,.inw{display:none}.layout{display:block;margin:0}main{max-width:none;padding:0}body{background:#fff;color:#000}.top::after{display:none}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+  <button id="sidebtn" type="button" aria-label="Show or hide the contents tree">Contents</button>
+  <a class="brand" href="#/"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3v26"/><path d="M7 9l18 14M25 9L7 23"/><path d="M16 3c6 0 7.5 8 0 8"/></g></svg><span>Roman Patristics <small>Version 1</small></span></a>
+  <form id="sf" role="search"><input id="q" type="search" placeholder="Search Latin and English…  (press / )" aria-label="Search the texts" autocomplete="off"><select id="scope" aria-label="Where to search"></select><button type="submit">Search</button></form>
+  <div class="tools"><span id="modes" role="group" aria-label="Language view"><button type="button" data-m="en">English</button><button type="button" data-m="par">Both</button><button type="button" data-m="la">Latin</button></span>
+    <a href="#/about">About</a><label class="hide-m"><input type="checkbox" id="pgt"> Source markers</label>
+    <button id="fsm" type="button" aria-label="Smaller text">A−</button><button id="fsp" type="button" aria-label="Larger text">A+</button><button id="theme" type="button">Day / Night</button></div>
+</header>
+<div class="layout">
+  <nav id="side" aria-label="Contents"><div id="tree"></div></nav>
+  <main id="main" tabindex="-1"><noscript><p>This library needs JavaScript to search and browse.</p></noscript><p class="meta">Loading…</p></main>
+</div>
+<footer><b>AD MAIOREM DEI GLORIAM</b><br>✠ Roman Patristics, version 1. A non-profit project. See LICENSES.md for sources and rights notes. ✠</footer>
+<script>
+(function () {
+"use strict";
+var $ = function (i) { return document.getElementById(i); };
+var D = null, S = {}, C = {}, MODE = "par";
+function nz(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/v/g, "u").replace(/j/g, "i"); }
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function rx(t) {
+  var m = { a: "aáàâäæ", e: "eéèêëæœ", i: "iíìîïj", o: "oóòôöœ", u: "uúùûüv", n: "nñ", c: "cç", v: "uv", j: "ij" };
+  return t.split("").map(function (ch) { var s = m[ch.toLowerCase()]; return s ? "[" + s + s.toUpperCase() + "]" : ch.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("");
+}
+function fm(s, terms) {
+  s = esc(s);
+  if (terms && terms.length) { try { s = s.replace(new RegExp("(" + terms.map(rx).join("|") + ")", "gi"), "<mark>$1</mark>"); } catch (e) {} }
+  return s.replace(/\{\{(\d{4}[A-D])\}\}/g, '<span class="pgm">[$1]</span>');
+}
+function parseQ(q) {
+  var ph = [], tm = [];
+  q = q.replace(/"([^"]+)"/g, function (_, p) { ph.push(nz(p).trim()); return " "; });
+  nz(q).split(/[^a-z0-9*]+/).forEach(function (w) { if (w.replace(/\*/g, "").length >= 3) tm.push(w); });
+  ph.forEach(function (p) { p.split(/[^a-z0-9]+/).forEach(function (w) { if (w.length >= 3) tm.push(w); }); });
+  return { terms: tm.filter(function (w, i) { return tm.indexOf(w) === i; }), phrases: ph, hl: tm.map(function (w) { return w.replace(/\*/g, ""); }).concat(ph.filter(function (p) { return p.length > 2; })) };
+}
+function parseHash() {
+  var h = location.hash.replace(/^#\/?/, ""), qi = h.indexOf("?"), qs = qi > -1 ? h.slice(qi + 1) : ""; if (qi > -1) h = h.slice(0, qi);
+  var o = {}; qs.split("&").forEach(function (kv) { var a = kv.split("="); if (a[0]) o[a[0]] = decodeURIComponent((a[1] || "").replace(/\+/g, " ")); });
+  return { p: h.split("/").filter(Boolean), q: o };
+}
+function href(wid, uid, dv, h) { return "#/w/" + wid + (uid ? "/" + uid : "") + (dv ? "/" + dv : "") + (h ? "?h=" + encodeURIComponent(h) : ""); }
+function main(h) { $("main").innerHTML = h; }
+function title(t) { document.title = t + " | Roman Patristics"; }
+function getFile(f) { if (!C[f]) C[f] = fetch("data/texts/c" + f + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); return C[f]; }
+function getSearch(g) { if (!S[g]) S[g] = fetch("data/search/" + g + ".json").then(function (r) { return r.json(); }); return S[g]; }
+function orn() { return '<p class="orn" aria-hidden="true">✠ ✝ ✠</p>'; }
+function authorWorks(a) { return D.authors[a].works.filter(function (w) { return D.works[w]; }); }
+
+function buildTree() {
+  var h = "";
+  D.groups.forEach(function (g) {
+    h += '<details class="tg" open><summary><span class="cr">✝</span> ' + esc(g.title) + "</summary>";
+    g.authors.forEach(function (ak) {
+      var a = D.authors[ak];
+      h += '<details class="ta" data-a="' + ak + '"><summary><a href="#/a/' + ak + '">' + esc(a.name) + "</a></summary>";
+      authorWorks(ak).forEach(function (wid) {
+        var w = D.works[wid];
+        h += '<details class="tw" data-w="' + wid + '"><summary><a href="#/w/' + wid + '">' + esc(w.title) + "</a></summary>";
+        if (w.units.length > 1) w.units.forEach(function (u) { h += '<a class="tu" data-u="' + wid + "/" + u.id + '" href="' + href(wid, u.id) + '">' + esc(u.t) + "</a>"; });
+        h += "</details>";
+      });
+      h += "</details>";
+    });
+    h += "</details>";
+  });
+  $("tree").innerHTML = h;
+}
+function syncTree(a, w, u) {
+  [].forEach.call(document.querySelectorAll("#tree .on"), function (e) { e.classList.remove("on"); });
+  [].forEach.call(document.querySelectorAll("#tree details.ta,#tree details.tw"), function (d) { d.open = false; });
+  if (a) { var da = document.querySelector('#tree details.ta[data-a="' + a + '"]'); if (da) { da.open = true; da.querySelector("summary a").classList.add("on"); } }
+  if (w) { var dw = document.querySelector('#tree details.tw[data-w="' + w + '"]'); if (dw) { dw.open = true; var pa = dw.closest("details.ta"); if (pa) pa.open = true; if (!u) dw.querySelector("summary a").classList.add("on"); } }
+  if (u) { var l = document.querySelector('#tree a.tu[data-u="' + w + "/" + u + '"]'); if (l) { l.classList.add("on"); if (l.scrollIntoView) l.scrollIntoView({ block: "nearest" }); } }
+}
+function home() {
+  title("Library"); syncTree();
+  var h = '<h1>Roman Patristics</h1><p class="lead">The Latin Fathers in Latin and English. Choose an author from the tree on the left, or search every text.</p>' + orn();
+  D.groups.forEach(function (g) {
+    h += "<h2>" + esc(g.title) + '</h2><p class="meta">' + esc(g.sub) + '</p><table class="cat"><thead><tr><th>Author</th><th>Dates</th><th>Works</th></tr></thead><tbody>';
+    g.authors.forEach(function (ak) { var a = D.authors[ak]; h += '<tr><td><a href="#/a/' + ak + '">' + esc(a.name) + "</a></td><td>" + esc(a.dates || "") + "</td><td>" + authorWorks(ak).length + "</td></tr>"; });
+    h += "</tbody></table>";
+  });
+  main(h);
+}
+function authorPage(ak) {
+  var a = D.authors[ak]; if (!a) return home();
+  title(a.name); syncTree(ak);
+  var h = '<p class="crumb"><a href="#/">Library</a> › ' + esc(a.name) + "</p><h1>" + esc(a.name) + "</h1>" + (a.dates ? '<p class="meta">' + esc(a.dates) + "</p>" : "") + orn();
+  if (a.bio && a.bio.length) { h += "<h2>About the author</h2>"; a.bio.forEach(function (b) { h += b[0] === "h" ? '<h3 class="sh">' + esc(b[1]) + "</h3>" : "<p>" + esc(b[1]) + "</p>"; }); }
+  h += '<h2>Works</h2><ol class="toc">';
+  authorWorks(ak).forEach(function (wid) { var w = D.works[wid]; h += '<li><a href="#/w/' + wid + '">' + esc(w.title) + '</a> <span class="cnt">' + w.units.length + (w.units.length === 1 ? " section" : " sections") + "</span></li>"; });
+  main(h + "</ol>");
+}
+function workPage(wid) {
+  var w = D.works[wid]; if (!w) return home();
+  var a = D.authors[w.author]; title(w.title); syncTree(w.author, wid);
+  var h = '<p class="crumb"><a href="#/">Library</a> › <a href="#/a/' + w.author + '">' + esc(a.name) + "</a> › " + esc(w.title) + "</p><h1>" + esc(w.title) + "</h1>";
+  if (w.tl) h += '<p class="tl">' + esc(w.tl) + "</p>";
+  h += '<p class="meta">' + esc(a.name) + (w.vols && w.vols.length ? " · " + esc(w.vols.join("; ")) : "") + "</p>" + orn();
+  h += '<form class="inw" data-w="' + wid + '"><input type="search" placeholder="Search in this work…" aria-label="Search in this work"><button>Search</button></form><h2>Contents</h2><ol class="toc">';
+  w.units.forEach(function (u) { h += '<li><a href="' + href(wid, u.id) + '">' + esc(u.t) + '</a> <span class="cnt">' + u.n + "</span></li>"; });
+  main(h + "</ol>");
+}
+function blocks(bl, terms) {
+  var h = "";
+  (bl || []).forEach(function (b) {
+    if (b[0] === "pl") h += '<span class="pgm">[' + esc(b[1]) + "]</span>";
+    else if (b[0] === "h") h += '<h4 class="sh">' + fm(b[1], terms) + "</h4>";
+    else if (b[0] === "q") h += "<blockquote>" + fm(b[1], terms) + "</blockquote>";
+    else h += "<p>" + fm(b[1], terms) + "</p>";
+  });
+  return h;
+}
+function unitPage(wid, uid, dv, hq) {
+  var w = D.works[wid]; if (!w) return home();
+  var L = w.units, i = -1; L.forEach(function (u, k) { if (u.id === uid) i = k; }); if (i < 0) return workPage(wid);
+  var u = L[i], a = D.authors[w.author], terms = hq ? parseQ(hq).hl : [];
+  title(u.t + " – " + w.title); syncTree(w.author, wid, uid);
+  var crumb = '<p class="crumb"><a href="#/">Library</a> › <a href="#/a/' + w.author + '">' + esc(a.name) + '</a> › <a href="#/w/' + wid + '">' + esc(w.title) + "</a></p>";
+  main(crumb + "<h1>" + esc(u.t) + '</h1><p class="meta">Loading…</p>');
+  getFile(u.f).then(function (j) {
+    var cur = parseHash(); if (cur.p[1] !== wid || cur.p[2] !== uid) return;
+    var divs = j.u[uid] || [], nav = '<nav class="unav">' + (i > 0 ? '<a href="' + href(wid, L[i - 1].id) + '">‹ ' + esc(L[i - 1].t) + "</a>" : "<span></span>") + (i < L.length - 1 ? '<a href="' + href(wid, L[i + 1].id) + '">' + esc(L[i + 1].t) + " ›</a>" : "<span></span>") + "</nav>";
+    var h = crumb + "<h1>" + esc(u.t) + "</h1>" + (w.title !== u.t ? '<p class="meta">' + esc(w.title) + "</p>" : "") + orn();
+    if (hq) h += '<p class="small">Highlighting “' + esc(hq) + '”. <a href="' + href(wid, uid) + '">Clear</a></p>';
+    var labs = divs.map(function (d, k) { return d.n ? '<a href="' + href(wid, uid, "d" + (k + 1), hq) + '">' + esc(d.n) + "</a>" : ""; }).filter(Boolean);
+    if (labs.length > 1) h += '<details class="jump"><summary>' + labs.length + " divisions in this section</summary><p>" + labs.join(" ") + "</p></details>";
+    h += nav;
+    divs.forEach(function (d, k) {
+      var both = d.en && d.la;
+      h += '<section class="dv" id="d' + (k + 1) + '">';
+      if (d.n || d.t || d.tl) h += '<h3 class="dn">' + (d.n ? '<a href="' + href(wid, uid, "d" + (k + 1), hq) + '" title="Link to this division">' + esc(d.n) + "</a>" : "") + (d.t ? ' <span class="dt">' + fm(d.t, terms) + "</span>" : "") + "</h3>" + (d.tl ? '<p class="dtl">' + fm(d.tl, terms) + "</p>" : "");
+      h += '<div class="cols' + (both ? " two" : "") + '">' + (d.en ? '<div class="en" lang="en">' + blocks(d.en, terms) + "</div>" : "") + (d.la ? '<div class="la" lang="la">' + blocks(d.la, terms) + "</div>" : "") + "</div></section>";
+    });
+    main(h + nav);
+    var el = dv && $(dv); if (!el) el = $("main").querySelector("mark");
+    if (el) { el.scrollIntoView({ block: "start" }); if (dv) el.classList.add("flash"); } else window.scrollTo(0, 0);
+  }).catch(function () { main(crumb + '<p class="note">This section could not be loaded.</p>'); });
+}
+function divText(d) { return [d.t, d.tl].concat((d.en || []).map(function (b) { return b[1]; }), (d.la || []).map(function (b) { return b[1]; })).filter(Boolean).join(" "); }
+function searchGroup(g, pq, wlimit, onhit) {
+  return getSearch(g).then(function (si) {
+    var sets = pq.terms.map(function (t) {
+      var pre = t.slice(-1) === "*", w = t.replace(/\*/g, ""), set = {};
+      if (pre) Object.keys(si.w).forEach(function (k) { if (k.indexOf(w) === 0) si.w[k].forEach(function (u) { set[u] = 1; }); }); else (si.w[w] || []).forEach(function (u) { set[u] = 1; });
+      return set;
+    });
+    if (!sets.length) return 0;
+    var cand = Object.keys(sets[0]).filter(function (u) { return sets.every(function (s) { return s[u]; }); }).map(Number).filter(function (k) { return !wlimit || si.d[k][0] === wlimit; });
+    var hits = 0;
+    return cand.slice(0, 80).reduce(function (pr, k) {
+      return pr.then(function () {
+        if (hits >= 60) return; var wid = si.d[k][0], uid = si.d[k][1], u = D.works[wid].units.filter(function (x) { return x.id === uid; })[0];
+        return getFile(u.f).then(function (j) {
+          (j.u[uid] || []).forEach(function (d, n) {
+            var raw = divText(d), t = nz(raw);
+            if (hits < 60 && pq.terms.every(function (w) { return t.indexOf(w.replace(/\*/g, "")) > -1; }) && pq.phrases.every(function (p) { return t.indexOf(p) > -1; })) {
+              hits++; var at = Math.max(0, pq.hl.length ? t.indexOf(pq.hl[0]) : 0);
+              onhit({ wid: wid, uid: uid, ut: u.t, dn: d.n, dv: "d" + (n + 1), sn: (at > 60 ? "… " : "") + raw.slice(Math.max(0, at - 60), at + 160) + (raw.length > at + 160 ? " …" : "") });
+            }
+          });
+        }).catch(function () {});
+      });
+    }, Promise.resolve()).then(function () { return { units: cand.length, shown: hits }; });
+  });
+}
+function searchPage(q, scope) {
+  title("Search: " + q); syncTree();
+  var pq = parseQ(q), wlimit = "", gs = D.groups.map(function (g) { return g.id; });
+  if (D.works[scope]) { wlimit = scope; gs = D.groups.filter(function (g) { return g.authors.some(function (a) { return D.authors[a].works.indexOf(scope) > -1; }); }).map(function (g) { return g.id; }); }
+  else if (gs.indexOf(scope) > -1) gs = [scope];
+  var h = "<h1>Search</h1><p>Results for <b>" + esc(q) + "</b>. Latin and English are searched together; accents are ignored, and u/v and i/j count as the same letter. Use quotation marks for a phrase and * for a word beginning.</p>" + orn();
+  if (!pq.terms.length) { main(h + '<p class="note">Use words of at least three letters.</p>'); return; }
+  h += '<div id="sres"></div>'; main(h); var tot = 0;
+  gs.reduce(function (pr, g) {
+    return pr.then(function () {
+      var box = document.createElement("div"), gt = D.groups.filter(function (x) { return x.id === g; })[0].title;
+      box.innerHTML = "<h2>" + esc(gt) + '</h2><p class="meta">Searching…</p><ul class="res"></ul>'; $("sres").appendChild(box);
+      var ul = box.querySelector("ul");
+      return searchGroup(g, pq, wlimit, function (r) { tot++; ul.insertAdjacentHTML("beforeend", '<li><a href="' + href(r.wid, r.uid, r.dv, q) + '"><b>' + esc(D.works[r.wid].title) + " · " + esc(r.ut) + (r.dn ? " · " + esc(r.dn) : "") + "</b></a><br><span>" + fm(r.sn, pq.hl) + "</span></li>"); })
+        .then(function (res) { box.querySelector("p").textContent = ul.children.length ? (res && (res.units > 80 || res.shown >= 60) ? "Showing the first " + ul.children.length + " matches. Add words to narrow the search." : ul.children.length + " matching divisions.") : "No matches."; });
+    });
+  }, Promise.resolve()).then(function () { if (!tot) $("sres").insertAdjacentHTML("afterbegin", '<p class="note">Nothing found. Try fewer words, or part of a word with *.</p>'); });
+}
+function about() {
+  title("About"); syncTree();
+  main('<h1>About Roman Patristics</h1>' + orn() + '<h2>The collection</h2><p>These are the Latin text and English translation of works by the Latin Fathers and other early Western writers, arranged in three groups that follow the volumes of the collection: Foundational Latin Fathers, Orthodox Latin Fathers, and the Addenda.</p>' +
+  '<h2>How the texts are organised</h2><p>Every work follows one plan: author, work, book or section, then numbered divisions (chapters, letters, homilies or paragraphs). In each division the English translation and the Latin original sit side by side. Use the buttons at the top to show English only, both, or Latin only. Each division has its own link.</p>' +
+  '<h2>Searching</h2><p>One search box covers Latin and English together. Accents are ignored, u/v and i/j count as the same letter, and all words must appear in the same division. Use quotation marks for a phrase and a * after the start of a word to match any ending.</p>' +
+  '<h2>How the text was prepared</h2><p>The text was cleaned by a program: odd spaces and spacing around punctuation were fixed, stray footnote numbers left in the English were removed, and the Migne column numbers in the Latin were kept as source markers (tick “Source markers” to see them). The program also found the books, chapters and letters from the headings and matched each English division with its Latin one. It cannot be perfect: some divisions may be matched or numbered wrongly, and a few works have only one language. Please report problems.</p>' +
+  '<h2>Rights</h2><p>See <code>LICENSES.md</code> in the repository.</p>');
+}
+function route() {
+  if (!D) return; var h = parseHash(), p = h.p;
+  if (!p.length) return home();
+  if (p[0] === "a" && p[1]) return authorPage(p[1]);
+  if (p[0] === "about") return about();
+  if (p[0] === "search") return searchPage(h.q.q || "", h.q.w);
+  if (p[0] === "w" && p[1]) return p[2] ? unitPage(p[1], p[2], p[3], h.q.h) : workPage(p[1]);
+  home();
+}
+function setMode(m) { MODE = m; document.body.className = document.body.className.replace(/\bmode-\w+/g, "").trim() + " mode-" + m; [].forEach.call(document.querySelectorAll("#modes button"), function (b) { b.setAttribute("aria-pressed", b.dataset.m === m); }); try { localStorage.setItem("mode", m); } catch (e) {} }
+function init() {
+  var o = '<option value="all">All texts</option>'; D.groups.forEach(function (g) { o += '<option value="' + g.id + '">' + esc(g.title) + "</option>"; }); $("scope").innerHTML = o;
+  buildTree();
+  $("sf").addEventListener("submit", function (e) { e.preventDefault(); var q = $("q").value.trim(); if (q) location.hash = "#/search?q=" + encodeURIComponent(q) + "&w=" + $("scope").value; });
+  $("main").addEventListener("submit", function (e) { var f = e.target.closest(".inw"); if (f) { e.preventDefault(); var q = f.querySelector("input").value.trim(); if (q) location.hash = "#/search?q=" + encodeURIComponent(q) + "&w=" + f.dataset.w; } });
+  route();
+}
+window.addEventListener("hashchange", function () { document.body.classList.remove("sideopen"); route(); });
+document.addEventListener("keydown", function (e) { if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); $("q").focus(); } });
+$("sidebtn").addEventListener("click", function () { document.body.classList.toggle("sideopen"); });
+$("modes").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) setMode(b.dataset.m); });
+$("theme").addEventListener("click", function () { var r = document.documentElement, d = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches; r.dataset.theme = d ? "light" : "dark"; try { localStorage.setItem("theme", r.dataset.theme); } catch (e) {} });
+function fs(d) { var v = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--fs")) || 18; v = Math.max(14, Math.min(26, v + d)); document.documentElement.style.setProperty("--fs", v + "px"); try { localStorage.setItem("fs", v); } catch (e) {} }
+$("fsm").addEventListener("click", function () { fs(-1); }); $("fsp").addEventListener("click", function () { fs(1); });
+$("pgt").addEventListener("change", function () { document.body.classList.toggle("showpg", this.checked); try { localStorage.setItem("pg", this.checked ? "1" : ""); } catch (e) {} });
+try { var f0 = localStorage.getItem("fs"); if (f0) document.documentElement.style.setProperty("--fs", f0 + "px"); if (localStorage.getItem("pg")) { document.body.classList.add("showpg"); $("pgt").checked = true; } setMode(localStorage.getItem("mode") || "par"); } catch (e) { setMode("par"); }
+fetch("data/index.json").then(function (r) { return r.json(); }).then(function (d) { D = d; init(); }).catch(function () { main('<p class="note">The library data could not be loaded. If you opened this file directly, serve the folder with a local web server (for example “python3 -m http.server”) or use the published GitHub Pages site.</p>'); });
+})();
+
+</script>
+</body>
+</html>

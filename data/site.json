@@ -1,0 +1,2508 @@
+{
+ "groups": [
+  {
+   "id": "foundational",
+   "title": "Foundational Latin Fathers",
+   "sub": "The earliest Latin writers, from Minucius Felix to Lactantius.",
+   "authors": [
+    "minucius",
+    "tertullian",
+    "cyprian",
+    "novatian",
+    "arnobius",
+    "lactantius"
+   ]
+  },
+  {
+   "id": "orthodox",
+   "title": "Orthodox Latin Fathers",
+   "sub": "Hilary, Ambrose, Augustine, Boethius, Leo, Anselm and others.",
+   "authors": [
+    "hilary",
+    "ambrose",
+    "augustine",
+    "boethius",
+    "leo",
+    "agatho",
+    "anselm",
+    "vincent",
+    "alcuin"
+   ]
+  },
+  {
+   "id": "addenda",
+   "title": "Orthodox Latin Fathers: Addenda",
+   "sub": "Further Fathers and writers: Jerome, Rufinus, Prosper, Gelasius, Fulgentius, Gregory the Great, Isidore, Ildefonsus and others.",
+   "authors": [
+    "victorinus",
+    "optatus",
+    "jerome",
+    "tyconius",
+    "rufinus",
+    "prosper",
+    "gelasius",
+    "fulgentius",
+    "caesarius",
+    "gregory",
+    "isidore",
+    "ildefonsus",
+    "paschasius"
+   ]
+  }
+ ],
+ "authors": {
+  "minucius": {
+   "key": "minucius",
+   "name": "Minucius Felix",
+   "group": "foundational",
+   "bio": [
+    [
+     "p",
+     "One of the best apologies of the period from the second to the third century, and one of the most ancient productions of Latin Christian literature, is the Octavius of Minucius Felix."
+    ],
+    [
+     "p",
+     "The Octavius is a dialogue divided into four parts."
+    ],
+    [
+     "p",
+     "1. It opens with an introduction (1-4) in which the characters appear upon the scene. The author, who calls himself Marcus, wishes to tell how his friend Octavius succeeded in winning over to Christianity the pagan Caecilius Natalis. One day these three were enjoying a walk by the sea, near Ostia, when they passed before a statue of Serapis. Caecilius salutes the statue and the act starts a discussion of the religious question. They determine to thresh out the question thoroughly, and Marcus is constituted arbiter of the controversy between Caecilius and Octavius."
+    ],
+    [
+     "p",
+     "2. The second part (5-13) is taken up almost entirely by a speech of Caecilius. In this speech we may distinguish three leading ideas:"
+    ],
+    [
+     "p",
+     "a) A philosophical development. Truth is inaccessible: we know nothing about the gods, who, at any rate, are little concerned with men. Hence, in matters of religion it is wiser to follow the laws of one's own country."
+    ],
+    [
+     "p",
+     "b) An attack upon Christianity. The Christians do not follow these laws: they form a secret society, immoral and criminal, the enemy of all mankind. Moreover, their worship is absurd, since they adore a crucified man."
+    ],
+    [
+     "p",
+     "c) Conclusion. Away with all religious innovations: let things remain as they are."
+    ],
+    [
+     "p",
+     "3. In the third part (14-38) Octavius closely follows the arguments of his opponent and refutes them one by one. We can know God: reason proves the existence of one God and of a Providence. Polytheism originated from a suggestion of the demons; they are the ones who spread against the Christians the calumnies mentioned by Caecilius. The Christians are pure in all their ways; their beliefs and their worship are reasonable and, in spite of persecutions, they [1] Many editions: the most complete is that of J. P. Waltzing, Louvain, 1903, with French translation and commentary. French translation by F. Record, Paris, 1911. See P. de Felice, Etude sur l'Octavius de Min. Felix, Blois, 1880; Gaston Boissier, La Fin du Paganisme, Paris, 1891, tome I; P. Monceaux, Hist. Litter. de l'Afrique Chretienne, I, Paris, 1901. find in the testimony of a good conscience a peace and happiness no one can take away. Things must not be allowed to remain as they are: \"Cohibeatur superstitio, impietas expietur, vera religio reservetur.\""
+    ],
+    [
+     "p",
+     "4. The fourth part (39-41) is the conclusion: Caecilius admits his defeat and becomes a Christian."
+    ],
+    [
+     "p",
+     "Critics are of one accord in declaring the Octavius to be the masterpiece of an able writer who, though possessed of very few original ideas, treated his subject in classic literary form. The dialogue has artistic freshness and beauty; the life and emotion that pervade it are never expressed in terms that are too violent. It is evidently modelled on Cicero's De Natura Deorum and De Divinations, as well as on Seneca's De Providentia and De Superstitions. The author wished to offer to educated pagans a defence of Christianity that would be acceptable to them, clothed as it was in a literary form which they relished. Hence his care to set aside in this exposition of the Christian religion everything mysterious or obscure for human reason and to bring into bold relief instead the lofty spiritual and moral teaching of the new faith."
+    ],
+    [
+     "p",
+     "The author of the Octavius calls himself, as we have already said, Marcus (3, 5). Lactantius and St. Jerome give us his full name, Marcus Minucius Felix. He was a distinguished lawyer, probably of African extraction, who lived in Rome and who, in his later years, passed from Stoicism to Christianity (1). The hero of the dialogue, Octavius Janu- arius, was also a convert, but he was dead when the book was written (1). As to his pagan friend, Caecilius Natalis, he too lived in Rome, although he seems to have come from Cirta (9,31). An inscription has been found there relating to a certain Marcus Caecilius Quinti films Quirina Natalis, who was a triumvir under Caracalla (211-217)."
+    ],
+    [
+     "p",
+     "The Octavius was certainly written after the year 175, because Fronto, who is spoken of as being dead or, at least, as a very old man (9, 31), died shortly after 175. A more precise dating of the composition would depend upon the opinion adopted concerning the relations of the Octavius with the Apologeticum of Tertullian. It is certain that one of the two authors knew and borrowed from the other. The Apologeticum dates from the year 197, and if its author made use of the Octavius, the latter must be placed between 175-197. If, on the contrary, the author of the Octavius used the Apologeticum, the former work must be posterior to 197 and must be placed at the end of the second or in the first half of the third century. This question is one of those upon which most critics are divided. Muralt, Ebert, Schwenke, and others uphold the priority of the Octavius; Massebieau, Harnack, and Monceaux, that of the Apologeticum. According to the latter group, the Octavius must be placed between 197 and 250."
+    ]
+   ],
+   "works": [
+    "minucius-main"
+   ],
+   "dates": "fl. c. 200–250"
+  },
+  "tertullian": {
+   "key": "tertullian",
+   "name": "Tertullian",
+   "group": "foundational",
+   "bio": [
+    [
+     "p",
+     "The African writers are by far the most numerous and the most important. It is in Africa that Latin ecclesiastical literature originated and reached its apogee in St. Augustine. One of the first representatives, if not the pioneer, of this school was Tertullian."
+    ],
+    [
+     "p",
+     "Quintus Septimius Florens Tertullianus was born, c. 160, at Carthage, where his father was garrisoned as a Roman officer. As the latter was a pagan, Tertullian's youth was not at all virtuous. But it was laborious, for Tertullian read and studied whatever he could lay his hands on. His erudition, consequently, was considerable. Of Roman law, in particular, he possessed a profound knowledge, and if he was not a lawyer by profession, he certainly had the temperament and spirit of one. His conversion to Christianity took place c. 193-195. We do not know what motives led him to become a Christian, but his conversion was sincere and complete. Towards the year 200, though married, he was ordained to the priesthood, passed undisturbed through the persecution of Septimius Severus, and thus reached the year 213, waging war against heresy and paganism."
+    ],
+    [
+     "p",
+     "It was at this time that Tertullian broke definitively with the Church. The cause of this rupture was the condemnation by Rome of Montanism and, more particularly, the papal authorization to contract a second marriage, which practice was denounced by Montanists. Tertullian now turned against Catholics the weapons he had so effectually wielded in his battles against heresy. Yet from this moment on there was a marked decrease in his literary activity. His last known work, De Pudicitia, was written from 217 to 222. After this date all trace of him is lost. We know only that he fell out with the bulk of the Montanists and became the leader of a special sect, known as Tertullianists. St. Jerome says that he lived to a very advanced age, which makes it likely that he died between 240 and 250."
+    ],
+    [
+     "p",
+     "Tertullian was a born fighter. Energetic of mind, independent of character, an implacable logician, he pushed his principles to the extreme and with an iron will, before which everything had to bend, fought all his life for what he thought to be true, good, and right. Unfortunately, he possessed the defects of his qualities. He lacks moderation; his logic runs into paradox. Carried away by his cause, he exaggerates principles and unconsciously distorts texts and facts; he picks arguments at random and, without stopping to discriminate, hurls them pell-mell at his opponent. His firmness is very often stubbornness. He exaggerates Christian morality and makes it impracticable, for he fails to perceive the truths connected with those he is developing, and applies to the complex problems of practical life an inflexible and abstract logic which suits only problems of pure speculation. In short, he is a very poor casuist."
+    ],
+    [
+     "p",
+     "Evidently there was in his character a notable amount of pride. He himself confessed that his great defect was impatience, i.e., inability to wait, to deal with things coolly, and to leave a part in the conduct of affairs and consciences to time, to God, and to other human influences besides his own."
+    ],
+    [
+     "p",
+     "Tertullian is a writer of the first order. Not that he has no serious and evident defects, for he is, on the contrary, often careless, nay unnatural and affected. His excessive terseness and fondness for contrast betray him into obscurity. He has an eye to rhetorical effect and counts purity of diction as nothing. He borrows words freely and does not hesitate, when there is need, to coin new ones. On the other hand he composes with care, his writings are generally very orderly and, even in his wildest digressions he never loses sight of the end in view. His style is altogether original, warm, crisp, and varied. The fire and genius which characterize his thought are felt in his style and compel the reader's assent, while they carry him on, breathless and amazed. Even his neologisms are often justified. Owing to the fact that he had to express new and Christian ideas in an ancient and pagan idiom, Tertullian was forced to introduce new terms into the language he wrote, or modify the meaning of old ones, to express his thought completely. He is the creator of theological terminology in Latin."
+    ],
+    [
+     "h",
+     "Selected texts:"
+    ],
+    [
+     "h",
+     "Adversus Praxeam / Against Praxeas"
+    ],
+    [
+     "h",
+     "De Carne Christi / On the Flesh of Christ"
+    ],
+    [
+     "h",
+     "Adversus Marcionem (Libri Quinque) / The Five Books Against Marcion"
+    ],
+    [
+     "h",
+     "De Resurrectione Carnis / On the Resurrection of the Flesh"
+    ],
+    [
+     "h",
+     "De Baptismo / On Baptism"
+    ],
+    [
+     "h",
+     "Adversus Hermogenem / Against Hermogenes"
+    ],
+    [
+     "h",
+     "De Praescriptione Haereticorum / The Prescription Against Heretics"
+    ],
+    [
+     "h",
+     "Adversus Valentinianos / Against the Valentinians"
+    ],
+    [
+     "h",
+     "Adversus Gnosticos Scorpiace / Against the Sting of the Gnostics"
+    ],
+    [
+     "h",
+     "Apologeticus / Apology"
+    ],
+    [
+     "h",
+     "De Testimonio Animae / On the Testimony of the Soul"
+    ],
+    [
+     "h",
+     "Adversus Judaeos / An Answer to the Jews"
+    ],
+    [
+     "h",
+     "De Oratione / On Prayer"
+    ]
+   ],
+   "works": [
+    "tertullian-praxeas",
+    "tertullian-flesh",
+    "tertullian-marcion",
+    "tertullian-resurrection",
+    "tertullian-baptism",
+    "tertullian-hermogenes",
+    "tertullian-valentinians",
+    "tertullian-scorpiace",
+    "tertullian-apology",
+    "tertullian-soul",
+    "tertullian-jews",
+    "tertullian-prayer",
+    "tertullian-prescription"
+   ],
+   "dates": "c. 155 – c. 220"
+  },
+  "cyprian": {
+   "key": "cyprian",
+   "name": "Cyprian of Carthage",
+   "group": "foundational",
+   "bio": [
+    [
+     "p",
+     "Caecilius Cyprianus was born at Carthage, probably c. 210, of wealthy but heathen parents. (The name Thascius, which is sometimes given him, is a sobriquet of unknown origin and meaning.) After a thorough and careful education, he entered upon the career of a rhetorician, practiced law, as it seems, soon became prominent and made the acquaintance of the most distinguished men of Carthage. But temporal prosperity could not satisfy him. About the year 245 he was converted to Christianity by Caecilianus, a venerable priest of Carthage, and his conversion was complete. Soon after, he was ordained a priest and, at the beginning of the year 249, succeeded Donatus in the see of Carthage. His episcopate lasted only nine years, but they were full of activity. The persecution of Decius broke out in 250. As a measure of prudence, and to avoid drawing the violence of the persecutors upon the people by his presence, Cyprian left Carthage and took refuge in the neighboring country. He returned to Carthage in the spring of 251 and at once took up the question of the Lapsi, i.e., those who had been led by the persecution into a more or less formal apostasy. A happy combination of moderation and severity enabled the bishop to bring the matter to a succesful conclusion. Between 252 and 254 a plague laid waste all Carthage, and in 255 began the quarrel which resulted in a division between Cyprian and Pope Stephen on the question of the validity of Baptism when administered by heretics. The controversy was scarcely ended when a new persecution broke out, in the month of August, 257. Cyprian was exiled to Curubis and remained there for a year. Recalled in 258, he was again arrested, summoned to offer sacrifice to the gods, and, upon his refusal, was sentenced to be beheaded the following day. The official records of his martyrdom are still extant."
+    ],
+    [
+     "p",
+     "A tradition handed down by St. Jerome tells us that St. Cyprian was an assiduous reader of the writings of Tertullian, and that in calling for them it was his habit to say, \"Da magistrum.\" However, it would be difficult to conceive of two characters more unlike than Cyprian and Tertullian. Tertullian was violent and passionate, whereas had complete mastery ot himself, and was patient and well-balanced. His biographer, Pontius, informs us that, whilst Cyrian's dignified address commanded respect, his simplicity, charity, and cordiality endeared him to all. He was prodigiously active, applying himself to every kind of work, yet was never hasty or over-excited. He was a man of authority and deserves to be ranked with such great administrators and popular leaders as Basil, Ambrose, Leo, and Gregory. Through his personal influence Cyprian made his see the center of the entire African episcopate and, although he did not possess the title, he was really their primate."
+    ],
+    [
+     "p",
+     "His literary works reflect the Saint's calm and equable temperament. He seldom aims at nicety of style or at effect, though in spite of his efforts he betrays his African temperament and his training in a school of rhetoric. His sole purpose is to write what will profit his readers. He possesses harmonious form of a classical writer. His Latin, less and expressive than that of Tertullian, is more correct, though at times the influence of post-classical decadence and Africanism is noticeable. His style was greatly admired and often imitated in the following centuries. Though not perfect, he is a good model."
+    ],
+    [
+     "p",
+     "St. Cyprian has left us, besides his letters, thirteen authentic works. They are either apologetic, or treatises on morals and ecclesiastical discipline."
+    ],
+    [
+     "p",
+     "On the Unity of the Church."
+    ]
+   ],
+   "works": [
+    "cyprian-main",
+    "cyprian-council",
+    "cyprian-testimonies"
+   ],
+   "dates": "c. 200 – 258"
+  },
+  "novatian": {
+   "key": "novatian",
+   "name": "Novatian",
+   "group": "foundational",
+   "bio": [
+    [
+     "p",
+     "The early life of Novatian[1] is known to us principally through the letters of Pope Cornelius to Fabius of Antioch, extracts of which are furnished by Eusebius.[2] Born probably in Italy, perhaps at Rome, Novatian was for some time thought to be possessed by the devil and was exorcised. Then, falling into a serious illness, he received Baptism of the sick (clinicorum) without episcopal consignation (i.e. without confirmation) — a circumstance which made him irregular for ordination. But Novatian was endowed with remarkable intellectual qualities and, in spite of the opposition of the clergy and many laymen, the then pope, Fabian, (or perhaps Pontian), ordained him to the priesthood, and in 250 we find him holding a prominent position at Rome. It was he who, during the vacancy of the Holy See, wrote to St. Cyprian, in the name of the Roman clergy, letter xxxi and, almost certainly, also letter xxxvi among those ascribed to the Bishop of Carthage. Hence Novatian might well have hoped to succeed Fabian, but the choice of the clergy and the people fell on Cornelius (March, 251). Embittered by this disappointment, Novatian sought espiscopal consecration from three rural bishops and set up a schismatical church, which was still flourishing in the Orient in the fifth century. After this break, nothing more is heard of Novatian. Socrates,[3] says he died a martyr's death in the persecution of Valerian (257-258), but this information is not trustworthy."
+    ],
+    [
+     "p",
+     "St. Jerome,[4] without pretending to enumerate all the works Novatian, relates that he wrote on Easter, on the Sabbath, on Circumcision, on the (high) Priest, on prayer, on Jewish meats, on persecution, on Attala, and on the Trinity. Of all these writings there remain only two letters to St. Cyprian, the De Trinitate and the treatise De Cibis Judaicis, just mentioned."
+    ],
+    [
+     "p",
+     "The letters were written in 250-251 to inform St. Cyprian of the opinion of the Roman clergy regarding the lapsi. That opinion is, on the whole, in conformity with that of the Bishop of Carthage."
+    ],
+    [
+     "p",
+     "The De Trinitate, Novatian's masterpiece, was written before 250. It is a commentary on a formula of faith shorter than the Apostles' Creed, yet longer than the simple baptismal formula. Chs. 1-8 treat of God and His perfections, the creation, and the Mosaic revelation; chs. 9-28, of Jesus Christ, true man and true God, and His personal distinction the Father; ch. 29, of the Holy Spirit and His action Old and New Testaments; chs. 30-31 return to the fand the Son, to show that they are but one God. The De Trinitate was the first work written at Rome on a theological subject in Latin. It was written in a logical order and clear style, and was long esteemed as the model work of its kind."
+    ],
+    [
+     "p",
+     "The De Cibis Judaicis is a schismatic work of Novatian. It is a kind of pastoral letter, addressed to the Novatian community, in which he explains allegorically the distinction of meats among the Jews. We cannot but notice certain philosophical ideas which confirm what St. Cyprian said about the author's Stoical turn of mind."
+    ],
+    [
+     "p",
+     "No composition worthy of note has been left us by the Popes of the third century. All we have is a few letters or fragments. Among the more important documents must be mentioned the edict of Pope Callixtus (217-222), mentioned above; a few letters of Pope Cornelius (251-253) to St. Cyprian and to Fabius of Antioch; the letters of Pope Stephen (254-257) to St. Cyprian and the churches of Asia Minor on the question of Baptism by heretics; and finally the letter of Pope Dionysius (259-268) to Dionysius of Alexandria on the divinity of Jesus Christ."
+    ]
+   ],
+   "works": [
+    "novatian-trinity-nov",
+    "novatian-meats",
+    "novatian-epistle-nov"
+   ],
+   "dates": "fl. c. 250"
+  },
+  "arnobius": {
+   "key": "arnobius",
+   "name": "Arnobius of Sicca",
+   "group": "foundational",
+   "bio": [
+    [
+     "p",
+     "I. Arnobius.[1] Very little is known of Arnobius, surnamed the Ancient. He was born c. 255-260, taught rhetoric at Sicca, a small town in Proconsular Numidia, where he had Lactantius for a pupil. Arnobius was at that time a fervent pagan, pious even to superstition, and a declared enemy of the Christian religion. About 295 or 296 he was led rather suddenly to embrace Christianity. This action was a surprise to those about him; so much so that the bishop to whom he applied, fearing dissimulation, exacted a proof of sincerity before he would admit him among the catechumens. Arnobius furnished this proof by composing the first two books of his treatise Adversus Nationes, and then received Baptism. From this time on we know nothing more t him. St. Jerome seems to fix the date of his death in 327."
+    ],
+    [
+     "p",
+     "The only Christian work of Arnobius is his Apology Against the Pagans (Adversus Nationes), in seven books. In the first two books, written c. 296, he answers those who make Christianity the cause of all the evils which devestate the Roman Empire. The five other books are polemical. Arnobius assumes the offensive and censures lism, both official and popular, and its philosophy. Here and there he manifests real ability and broad erudition."
+    ],
+    [
+     "p",
+     "Although he has not the genius of Tertullian, he has something of his literary qualities and imitates his bold, rapid, brilliant, and witty style. But he knows very little of the religion he is defending. Christianity for him is a sort of exalted spiritualism. An exaggerated diffidence of the power of human reason and a bitter pessimism cause him to depreciate man's powers unduly. His style is frequently over-emphatic, redundant, and even incorrect. Very often Arnobius has not the right notion of the things of which he speaks, and does not employ the correct terms to describe them."
+    ]
+   ],
+   "works": [
+    "arnobius-against-heathen"
+   ],
+   "dates": "fl. c. 300"
+  },
+  "lactantius": {
+   "key": "lactantius",
+   "name": "Lactantius",
+   "group": "foundational",
+   "bio": [
+    [
+     "p",
+     "Lactantius. Lucius Caecilius Firmianus — Lactantius is merely a surname[1] — was born in the neighborhood of Cirta, or Mascula (Numidia), probably between the years 240 and 250. He completed his studies under the direction of Arnobius, became a master in his turn, and taught rhetoric, first in Africa and then, towards 290, at Nicomedia, whither he had been called by the Emperor Diocletian. It was in the latter city that he became a Christian, c. 300. He passed through the persecution untouched, witnessed in 311 the palinody of the Emperor Galerius, and, in 317 at the latest, was named by Constantine as tutor of his son Crispus. It is probable he never left the court from this time on. The time and place of his death are unknown."
+    ],
+    [
+     "p",
+     "Lactantius, of a calm and well-balanced mind, was a lover of peace and a sincere Christian, who did his work without noise. From the intellectual point of view, he was the type of the rhetorician and scholar. For him to write well is not to express personal ideas in a strong and personal way, but to imitate as closely as possible the great models of Latin antiquity, especially Cicero, by introducing everywhere in his sentences order, measure, and harmony. Lactantius is a classicist; his style is clear and his diction as pure as his subject and the period at which he writes allow; but he is extremely cold and formal. His theology is mediocre; like Arnobius, he almost confounds Christianity with Deism. The only dogma he persistently sets forth is that of Divine Providence."
+    ],
+    [
+     "p",
+     "If we except the works written before his conversion and the two books of Letters to Demetrianus, written during the Christian period of his life, but no longer extant, there remain known to us four apologetical, one historical, and probably one poetical work."
+    ],
+    [
+     "p",
+     "Lactantius' best apologetical work is entitled Divine Institutions (Divinae Institutiones), in seven books. The first of these books seems to have been completed in 307, and the entire work in 311. The author's purpose was to establish the truth of Christianity and to set forth its dogmatic moral teaching in a form pleasing to cultured minds. To accomplish this he proves in Book I the unity of God and refutes polytheism. In Book II he demonstrates the necessity of a religion and the fact that paganism cannot be the true worship of God. In Book III he shows that philosophy is incapable of giving men the religious teaching they need. He then asks what will give them this teaching, and answers, Christianity. Book IV brings out the truth of Christianity and Books V-VII expose its moral system, its discipline, and its beliefs about the end of the world and the future life."
+    ],
+    [
+     "p",
+     "Lactantius wrote also a sort of introduction to the Divinae Institutiones, a small tract entitled De Opificio Dei, published ably in the last part of the year 305. Its purpose is to prove the existence of God from the marvelous organism of the human body. The De Ira Dei (310-311) is a complement to the Institutions, in which Lactantius shows that God punishes sin and rewards virtue. The Epitome (after 311) is a summary of all this, or rather a second and much abbreviated edition for those who would not attempt the work in its lengthier form."
+    ],
+    [
+     "p",
+     "In the De Ira Dei the author had not completely exhausted the idea of an avenging God; he had merely affirmed the existence of the divine retribution. After the triumph of Constantine he came to realize that the vengeance of God upon the persecutors of the Church was manifest and striking, and this led him to write, between 314 and 320, the De Mortibus Persecutorum. This sketch is at once historical and apologetical, — a history, remarkable for its accuracy, of the successive events and in particular the persecutions from the beginning of the reign of Diocletian until 313; an apology which points to the wretched deaths of the imperial tyrants as a just punishment for their cruelties. It has been denied that Lactantius is the author of the De Mortibus Persecutorum, chiefly because there is a contrast between the cold and regular style of Lactantius and the colored and lively one of the De Mortibus. However, this contrast may be sufficiently accounted for by the special nature of the subject and the passion created by the terrible record of the last persecution even in his habitually calm mind."
+    ],
+    [
+     "p",
+     "A short poem is attributed to Lactantius, entitled De Ave Phoenice (On the Phenix) which relates the myth of this bird as it was current in the fourth century. This ascription is probable, though not certain."
+    ],
+    [
+     "h",
+     "The divine institutes"
+    ],
+    [
+     "h",
+     "LUCII CAECILII FIRMIANI LACTANTII DIVINARUM INSTITUTIONUM"
+    ],
+    [
+     "p",
+     "book i."
+    ],
+    [
+     "p",
+     "of the false worship of the gods."
+    ]
+   ],
+   "works": [
+    "lactantius-main",
+    "lactantius-epitome",
+    "lactantius-anger",
+    "lactantius-workmanship"
+   ],
+   "dates": "c. 250 – c. 325"
+  },
+  "hilary": {
+   "key": "hilary",
+   "name": "Hilary of Poitiers",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "Often called the \"Hammer of the Arians\" and the \"Athanasius of the West,\" Hilary of Poitiers (c. 310–367 AD) was one of the most influential Latin theologians of the 4th century. He played a pivotal role in defending the divinity of Christ during a time when the Church was deeply divided."
+    ],
+    [
+     "h",
+     "Early Life and Conversion"
+    ],
+    [
+     "p",
+     "Born into a wealthy pagan family in Poitiers, Gaul (modern-day France), Hilary received a top-tier classical education in philosophy and rhetoric."
+    ],
+    [
+     "p",
+     "The Search for Meaning: His conversion wasn't a sudden \"bolt of lightning\" moment. Through disciplined study of the Old and New Testaments, he became convinced of the unity and omnipotence of God, eventually leading to his baptism in 345 AD."
+    ],
+    [
+     "p",
+     "Rise to Bishop: His character and intellect were so respected by the local community that he was elected Bishop of Poitiers around 350 AD, despite being a married layman at the time."
+    ],
+    [
+     "h",
+     "The Arian Conflict and Exile"
+    ],
+    [
+     "p",
+     "Hilary’s career was defined by his battle against Arianism, a heresy claiming that Jesus Christ was a created being and not co-eternal with God the Father."
+    ],
+    [
+     "p",
+     "Political Defiance: When Emperor Constantius II tried to force Western bishops to condemn Athanasius (the chief defender of orthodoxy in the East), Hilary refused."
+    ],
+    [
+     "p",
+     "Exile to Phrygia: In 356 AD, he was banished to Phrygia (modern Turkey). This backfired for the Emperor: while in the East, Hilary mastered Greek theology and bridged the gap between Eastern and Western Christian thought."
+    ],
+    [
+     "p",
+     "The \"Troublemaker\": He was so effective at arguing against Arianism in the East that the Arians petitioned the Emperor to send him back to Gaul just to get rid of him."
+    ],
+    [
+     "h",
+     "Key Theological Contributions"
+    ],
+    [
+     "p",
+     "Hilary’s writing style is dense and rigorous, reflecting his background in classical rhetoric."
+    ],
+    [
+     "p",
+     "\"De Trinitate\" (On the Trinity): His masterpiece. It was the first major study of the Trinity in the Latin language, providing a logical and scriptural defense of the \"consubstantiality\" (sharing the same substance) of the Father and the Son."
+    ],
+    [
+     "p",
+     "Introduction of Hymns: Observing how Arians used catchy songs to spread their views, Hilary began writing Latin hymns to teach orthodox doctrine, making him one of the pioneers of Western hymnody."
+    ],
+    [
+     "p",
+     "Biblical Commentary: He wrote the first complete Latin commentary on the Gospel of Matthew."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Hilary was declared a Doctor of the Church in 1851 by Pope Pius IX. He is remembered as a bridge-builder who translated complex Greek concepts into the Latin legal and philosophical mind, ensuring that the Nicene Creed survived in the West."
+    ]
+   ],
+   "works": [
+    "hilary-trinitate",
+    "hilary-auxentium",
+    "hilary-essentia",
+    "hilary-constantium"
+   ],
+   "dates": "c. 310 – 367"
+  },
+  "ambrose": {
+   "key": "ambrose",
+   "name": "Ambrose of Milan",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "Ambrose of Milan (c. 339–397 AD) stands as one of the four original \"Doctors of the Church.\" If Hilary of Poitiers was the \"Hammer,\" Ambrose was the \"Statesman\"—a brilliant administrator who asserted the Church’s moral authority over the Roman Empire itself."
+    ],
+    [
+     "h",
+     "Early Life: From Governor to Bishop"
+    ],
+    [
+     "p",
+     "Ambrose was born into Roman nobility. His father was the Praetorian Prefect of Gaul, placing Ambrose on a fast track for a high-ranking political career."
+    ],
+    [
+     "p",
+     "The Secular Leader: By 370 AD, he was the Consular Governor of Liguria and Emilia, headquartered in Milan."
+    ],
+    [
+     "p",
+     "The \"Accidental\" Bishop: In 374 AD, the city was in chaos following the death of its Arian bishop. Ambrose went to the cathedral to prevent a riot between Nicene Christians and Arians. Legend says a child’s voice suddenly cried out, \"Ambrosius episcopus!\" (Ambrose for bishop!)."
+    ],
+    [
+     "p",
+     "The Rapid Rise: Though only a catechumen (someone preparing for baptism), he was baptized, ordained, and consecrated as Bishop of Milan within a single week."
+    ],
+    [
+     "h",
+     "Church vs. State: Defying Emperors"
+    ],
+    [
+     "p",
+     "Ambrose famously believed that \"The Emperor is within the Church, not above it.\" He was the first church leader to successfully use his spiritual office to check the power of the throne."
+    ],
+    [
+     "p",
+     "The Altar of Victory: He successfully lobbied Emperor Gratian to remove the pagan Altar of Victory from the Roman Senate."
+    ],
+    [
+     "p",
+     "The Conflict with Justina: He refused a direct imperial command from Empress Justina to hand over a basilica to Arian worshippers, leading a \"sit-in\" protest until the military backed down."
+    ],
+    [
+     "p",
+     "The Penance of Theodosius: After Emperor Theodosius I ordered a massacre in Thessalonica, Ambrose barred the Emperor from entering the cathedral. He forced the most powerful man in the world to do public penance for months before being readmitted to communion."
+    ],
+    [
+     "h",
+     "Theological & Cultural Impact"
+    ],
+    [
+     "p",
+     "While not as original a philosopher as Augustine, Ambrose was a master of Allegorical Exegesis—finding deep spiritual meanings behind Old Testament texts."
+    ],
+    [
+     "p",
+     "The Conversion of Augustine: Perhaps his greatest \"theological\" achievement was his influence on Saint Augustine of Hippo. Augustine, then a skeptical rhetoric teacher, was moved by Ambrose’s preaching and was baptized by him in 387 AD."
+    ],
+    [
+     "p",
+     "Ambrosian Chant: He introduced \"Antiphonal\" singing (two choirs alternating) to the West. This style, known as Ambrosian Chant, remains a distinct liturgical tradition in Milan today."
+    ],
+    [
+     "p",
+     "Mariology: He was an early and staunch defender of the perpetual virginity of Mary, significantly shaping Western devotion."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Ambrose solidified the independence of the Western Church from imperial control. He proved that a bishop could be both a shepherd to the poor and a counselor (or critic) to the powerful."
+    ]
+   ],
+   "works": [
+    "ambrose-spirit",
+    "ambrose-faith",
+    "ambrose-incarnation"
+   ],
+   "dates": "c. 340 – 397"
+  },
+  "augustine": {
+   "key": "augustine",
+   "name": "Augustine of Hippo",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "Augustine of Hippo (354–430 AD) is arguably the most significant theologian in Western history. He bridged the gap between the classical Roman world and the burgeoning Christian Middle Ages, shaping how the West understands grace, sin, and the soul."
+    ],
+    [
+     "h",
+     "Early Life: The Restless Seeker"
+    ],
+    [
+     "p",
+     "Born in Thagaste (modern-day Algeria) to a devout Christian mother, Monica, and a pagan father, Patricius, Augustine’s early life was a turbulent search for truth and pleasure."
+    ],
+    [
+     "p",
+     "The Rhetorician: A brilliant student, he moved to Carthage to study rhetoric. There, he took a concubine (with whom he had a son, Adeodatus) and lived a life he later famously regretted in his writings."
+    ],
+    [
+     "p",
+     "Manichaeism and Neoplatonism: For nearly a decade, he followed Manichaeism (a dualistic religion of light vs. dark). Eventually disillusioned, he turned to Neoplatonist philosophy, which helped him conceptualize God as a non-material, supreme being."
+    ],
+    [
+     "p",
+     "The Milan Turning Point: While serving as a professor of rhetoric in Milan, he encountered Ambrose. Under Ambrose’s intellectual influence and a famous moment in a garden where he heard a child’s voice say \"Tolle lege\" (Pick up and read), he converted to Christianity in 386 AD."
+    ],
+    [
+     "h",
+     "Bishop of Hippo and Great Controversies"
+    ],
+    [
+     "p",
+     "Augustine returned to North Africa, was ordained a priest, and eventually became the Bishop of Hippo Regius. His tenure was defined by three massive intellectual battles:"
+    ],
+    [
+     "p",
+     "Against the Manichaeans: He argued that evil is not a \"substance\" created by a bad god, but a privatio boni (a privation or lack of good) caused by the misuse of human free will."
+    ],
+    [
+     "p",
+     "Against the Donatists: He defended the validity of the sacraments, arguing they depend on the grace of Christ, not the personal holiness of the priest."
+    ],
+    [
+     "p",
+     "Against the Pelagians: This was his most famous fight. He argued against Pelagius’s idea that humans can earn salvation through works. Augustine insisted on the necessity of Divine Grace, developing the doctrines of Original Sin and predestination."
+    ],
+    [
+     "h",
+     "Masterworks"
+    ],
+    [
+     "p",
+     "Augustine was a prolific writer, leaving behind over five million words. Two works stand above the rest:"
+    ],
+    [
+     "p",
+     "Confessiones (Confessions): The first Western autobiography. It is a deeply personal, \"raw\" account of his conversion and a philosophical meditation on time, memory, and the heart's longing for God."
+    ],
+    [
+     "p",
+     "De Civitate Dei (The City of God): Written after the Sack of Rome in 410 AD. He argued that while \"Earthly Cities\" (like Rome) rise and fall, the \"City of God\" is eternal. This work provided the framework for Western political philosophy and the relationship between Church and State."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Augustine’s influence is so vast that it is often said all Western theology is merely a \"footnote to Augustine.\" He provided the intellectual foundation for both the Roman Catholic Church and, centuries later, the Protestant Reformers (like Luther and Calvin), who drew heavily on his views on grace."
+    ]
+   ],
+   "works": [
+    "augustine-merits",
+    "augustine-spirit-letter",
+    "augustine-grace-christ",
+    "augustine-faith-creed",
+    "augustine-predestination",
+    "augustine-perseverance",
+    "augustine-julian",
+    "augustine-rebuke",
+    "augustine-adrumetum",
+    "augustine-heresies",
+    "augustine-adv-judaeos"
+   ],
+   "dates": "354 – 430"
+  },
+  "boethius": {
+   "key": "boethius",
+   "name": "Boethius",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "he is often described as the \"Last of the Romans and the First of the Scholastics.\" Operating at the sunset of the Roman Empire, Boethius acted as a literal bridge, translating Greek logic and philosophy into Latin just as the knowledge of Greek was dying out in the West."
+    ],
+    [
+     "h",
+     "Early Life: The Roman Aristocrat"
+    ],
+    [
+     "p",
+     "Boethius was born into the prestigious Anician family in Rome shortly after the \"fall\" of the Western Empire. He grew up under the rule of the Ostrogothic King, Theodoric the Great."
+    ],
+    [
+     "p",
+     "The Visionary Scholar: Boethius set a monumental goal for himself: to translate all the works of Aristotle and Plato into Latin and show their underlying harmony. While he didn't finish, his translations of Aristotle’s logic became the primary textbooks for Western Europe for the next 800 years."
+    ],
+    [
+     "p",
+     "Political Power: He rose to the rank of Magister Officiorum (Head of Government Services) under Theodoric. His sons were even appointed joint consuls in 522 AD, marking the pinnacle of his worldly success."
+    ],
+    [
+     "h",
+     "The Sudden Fall: From Palace to Prison"
+    ],
+    [
+     "p",
+     "His life took a tragic turn when he was accused of treason—specifically, conspiring with the Byzantine Emperor in the East against King Theodoric."
+    ],
+    [
+     "p",
+     "Imprisonment: Without a fair trial, Boethius was stripped of his wealth and honors and imprisoned in Pavia."
+    ],
+    [
+     "p",
+     "Writing under the Shadow of Death: While awaiting his execution, he did not write a legal defense or a bitter lament. Instead, he wrote his most famous work, De Consolatione Philosophiae."
+    ],
+    [
+     "p",
+     "Execution: In 524 AD, he was brutally executed. Because he died partly due to his defense of the Church's interests against an Arian king, he is venerated as Saint Severinus Boethius in certain regions."
+    ],
+    [
+     "h",
+     "Key Theological and Philosophical Works"
+    ],
+    [
+     "p",
+     "Boethius was unique because he used rigorous logic to explain Christian mysteries."
+    ],
+    [
+     "p",
+     "De Consolatione Philosophiae (The Consolation of Philosophy): A dialogue between Boethius and a personified \"Lady Philosophy.\" It tackles the \"Problem of Evil\" and how God’s foreknowledge can coexist with human free will. Interestingly, the book is highly philosophical and barely mentions Christ, yet it became the most-read book of the Middle Ages after the Bible."
+    ],
+    [
+     "p",
+     "The Opuscula Sacra (Theological Tractates): A series of short works where he applied Aristotelian logic to the Trinity and the Person of Christ. He famously defined a \"person\" as \"an individual substance of a rational nature\"—a definition still used in theology today."
+    ],
+    [
+     "p",
+     "Quadrivium: He coined the term \"Quadrivium\" to describe the four mathematical arts (Arithmetic, Music, Geometry, and Astronomy), which formed the core of medieval education."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Boethius saved the \"tools\" of thinking (logic and math) for the Middle Ages. Without his translations, the intellectual explosion of the 12th-century universities and the work of Thomas Aquinas might never have happened."
+    ],
+    [
+     "h",
+     "OPUSCULA SACRA"
+    ],
+    [
+     "h",
+     "THEOLOGICAL TRACTATES"
+    ],
+    [
+     "h",
+     "OF ANICIUS MANLIUS SEVERINUS BOETHIUS: ON THE TRINITY"
+    ],
+    [
+     "h",
+     "PROLOGUE"
+    ],
+    [
+     "p",
+     "A question long investigated, formed by reasonings and committed to writing—as much as the divine light has deigned to grant to the little spark of our mind—I have taken care to offer and share with you, being as desirous of your judgment as I am devoted to our discovery. In this matter, what my intention is whenever I commit thoughts to writing can be understood both from the difficulty of the material itself and from the fact that I converse only with rare persons, that is, with you. For I am not excited by the boasting of fame or by the empty clamors of the crowd; but if there is any external fruit, it cannot hope for any opinion other than one similar to the material itself. Therefore, wherever I have cast my eyes away from you, I encounter partly lazy sluggishness, partly cunning envy, so that he seems to inflict insult upon divine treatises who has thrown these things out to such human monsters not to be understood but rather to be trampled underfoot. For this reason I contract my style with brevity, and I veil things taken from the deepest teachings of philosophy with the significations of new words, so that they may converse only with me and with you, if ever you turn your eyes to them. But I have so removed others that those who have not been able to grasp them with understanding may seem unworthy even to read them. Certainly, we ought to inquire only as far as the insight of human reason is able to ascend to the heights of divinity. For in the other arts also, the same kind of limit is established, as far as the path of reason can approach. For medicine does not always bring health to the sick; but there will be no fault of the healer if he has omitted nothing of those things that ought to be done. And the same in other matters. But as much as this question is more difficult, so much ought it to be more readily excused. Nevertheless, you also must consider this: whether from the writings of blessed Augustine some seeds of reasoning have borne fruit coming into us. And concerning the proposed question, let us take our beginning from this point."
+    ],
+    [
+     "h",
+     "PROLOGUS"
+    ],
+    [
+     "p",
+     "Investigatam diutissime quaestionem, quantum nostrae mentis igniculum lux divina dignata est, formatam rationibus litterisque mandatam offerendam vobis communicandamque curavi tam vestri cupidus iudicii quam nostri studiosus inventi. Qua in re quid mihi sit animi quotiens stilo cogitata commendo, tum ex ipsa materiae difficultate tum ex eo quod raris id est vobis tantum conloquor, intellegi potest. Neque enim famae iactatione et inanibus vulgi clamoribus excitamur; sed si quis est fructus exterior, hic non potest aliam nisi materiae similem sperare sententiam. Quocumque igitur a vobis deieci oculos, partim ignava segnities partim callidus livor occurrit, ut contumeliam videatur divinis tractatibus inrogare qui talibus hominum monstris non agnoscenda haec potius quam proculcanda proiecerit. Idcirco stilum brevitate contraho et ex intimis sumpta philosophiae disciplinis novorum verborum significationibus velo, ut haec mihi tantum vobisque, si quando ad ea convertitis oculos, conloquantur; ceteros vero ita submovimus, ut qui capere intellectu nequiverint ad ea etiam legenda videantur indigni. Sane tantum a nobis quaeri oportet quantum humanae rationis intuitus ad divinitatis valet celsa conscendere. Nam ceteris quoque artibus idem quasi quidam finis est constitutus, quousque potest via rationis accedere. Neque enim medicina aegris semper affert salutem; sed nulla erit culpa medentis, si nihil eorum quae fieri oportebat omiserit. Idemque in ceteris. At quantum haec difficilior quaestio est, tam facilior esse debet ad veniam. Vobis tamen etiam illud inspiciendum est, an ex beati Augustini scriptis semina rationum aliquos in nos venientia fructus extulerint. Ac de proposita quaestione hinc sumamus initium."
+    ],
+    [
+     "h",
+     "[01]"
+    ],
+    [
+     "p",
+     "Many usurp the reverence of the Christian religion, but that faith prevails most and alone which is called catholic or universal, both on account of the precepts of universal rules by which the authority of the same religion is understood, and on account of this, that its worship has spread throughout almost all the ends of the world. Its judgment concerning the unity of the Trinity is this: \"The Father,\" they say, \"is God, the Son is God, the Holy Spirit is God.\" Therefore, the Father, Son, and Holy Spirit are one, not three gods. The reason for this conjunction is indifferentia (absence of difference). For those whom difference accompanies either increase or diminish, like the Arians, who, varying the Trinity by grades of merits, tear it apart and lead it into plurality. For the principle of plurality is alteritas (otherness); for apart from alteritas, neither can it be understood what plurality is. For the diversity of three things or of any number consists either in genus, or in species, or in number; for as often as \"the same\" is said, so often also is \"diverse\" predicated. Indeed, \"the same\" is said in three ways: either by genus, as the same man and horse, because they have the same genus, such as animal; or by species, as the same Cato and Cicero, because they have the same species, such as man; or by number, as Tullius and Cicero, because they are one in number. Therefore, \"diverse\" is also said either by genus, or by species, or by number. But diversity in number is made by the variety of accidents. For three men differ neither by genus nor by species but by their accidents; for even if we mentally separate all accidents from them, yet the place is different for all, which we can in no way imagine as one; for two bodies will not occupy one place, which is an accident. And therefore they are many in number, because they become many by accidents."
+    ],
+    [
+     "h",
+     "[01]"
+    ],
+    [
+     "p",
+     "Christianae religionis reverentiam plures usurpant sed ea fides pollet maxime ac solitarie quae cum propter universalium praecepta regularum, quibus eiusdem religionis intellegatur auctoritas, tum propterea, quod eius cultus per omnes paene mundi terminos emanavit, catholica vel universalis vocatur. Cuius haec de trinitatis unitate sententia est: \"Pater,\" inquiunt, \"deus filius deus spiritus sanctus deus.\" Igitur pater filius spiritus sanctus unus non tres dii. Cuius coniunctionis ratio est indifferentia. Eos enim differentia comitatur qui vel augent vel minuunt, ut Arriani qui gradibus meritorum trinitatem variantes distrahunt atque in pluralitatem diducunt. Principium enim pluralitatis alteritas est; praeter alteritatem enim nec pluralitas quid sit intellegi potest. Trium namque rerum vel quotlibet tum genere tum specie tum numero diversitas constat; quotiens enim idem dicitur, totiens diversum etiam praedicatur. Idem vero dicitur tribus modis: aut genere ut idem homo quod equus, quia his idem genus ut animal; vel specie ut idem Cato quod Cicero, quia eadem species ut homo; vel numero ut Tullius et Cicero, quia unus est numero. Quare diversum etiam vel genere vel specie vel numero dicitur. Sed numero differentiam accidentium varietas facit. Nam tres homines neque genere neque specie sed suis accidentibus distant; nam vel si animo cuncta ab his accidentia separemus, tamen locus cunctis diversus est quem unum fingere nullo modo possumus; duo enim corpora unum locum non obtinebunt, qui est accidens. Atque ideo sunt numero plures, quoniam accidentibus plures fiunt."
+    ],
+    [
+     "h",
+     "[02]"
+    ],
+    [
+     "p",
+     "Come then, let us enter in and examine each thing as it can be understood and grasped; for, as has been most excellently said, it belongs to an educated man to attempt to grasp faith concerning each thing just as the thing itself is."
+    ],
+    [
+     "p",
+     "For since there are three speculative parts: naturalis (natural philosophy), which is in motion and inabstracta (not abstracted) – ἀνυπεξαίρετος (for it considers the forms of bodies together with matter, which cannot actually be separated from bodies, which bodies are in motion, as when earth is carried downward and fire upward, and the form joined to matter has motion); mathematica (mathematics), which is without motion and inabstracta (for this speculates on the forms of bodies without matter and therefore without motion, which forms, since they are in matter, cannot be separated from them); theologica (theology), which is without motion and abstracta (abstracted) and separable (for the substantia of God lacks both matter and motion). In natural things, therefore, one must operate rationabiliter (reasonably); in mathematical things, disciplinaliter (according to discipline); in divine things, intellectualiter (intellectually); and one must not be led away to imaginations but rather inspect the form itself which is truly form and not an image, and which is ipsum esse (being itself) and from which being comes. For every being is from form. For a statue is not called such according to the bronze which is its matter, but according to the form by which the likeness of an animal is impressed upon it; and the bronze itself is not called according to the earth which is its matter, but it is called according to the figure of bronze. The earth itself also is not called according to ἄποιον ὕλην (quality-less matter) but according to dryness and weight, which are forms."
+    ],
+    [
+     "p",
+     "Nothing, therefore, is said to be according to matter, but according to its proper form. But the divine substantia is form without matter, and therefore it is one and is what it is. For other things are not what they are. For each thing has its being from those things from which it is, that is, from its parts; and it is this and that, that is, its parts joined together, but not this or that individually, as when an earthly man consists of soul and body, he is body and soul, not body or soul individually; therefore, he is not what he is. But that which is not from this and that but is only this truly is what it is; and it is most beautiful and most strong because it rests on nothing. Therefore, this is truly one in which there is no number, nothing in it other than what it is. For it cannot become a subject; for it is form. But forms cannot be subjects. For the reason that other forms are subject to accidents, as humanity, does not receive accidents because it itself is humanity, but because the matter subjected to it receives them; for while the matter subjected to humanity receives any accident, humanity itself seems to receive it. But a form which is without matter cannot be a subject, nor truly can it be in matter, for then it would not be form but an image. For from those forms which are apart from matter, these forms come which are in matter and constitute body. For we misuse the term when we call the others which are in bodies \"forms,\" since they are images. For they are made like those forms which are not constituted in matter."
+    ],
+    [
+     "p",
+     "There is, therefore, no diversity in Him, no plurality from diversity, no multitude from accidents, and therefore no number."
+    ],
+    [
+     "h",
+     "[02]"
+    ],
+    [
+     "p",
+     "Age igitur ingrediamur et unumquodque ut intellegi atque capi potest dispiciamus; nam, sicut optime dictum videtur, eruditi est hominis unumquodque ut ipsum est ita de eo fidem capere temptare."
+    ],
+    [
+     "p",
+     "Nam cum tres sint speculativae partes, naturalis, in motu inabstracta ἀνυπεξαίρετος (considerat enim corporum formas cum materia, quae a corporibus actu separari non possunt, quae corpora in motu sunt ut cum terra deorsum ignis sursum fertur, habetque motum forma materiae coniuncta), mathematica, sine motu inabstracta (haec enim formas corporum speculatur sine materia ac per hoc sine motu, quae formae cum in materia sint, ab his separari non possunt), theologica, sine motu abstracta atque separabilis (nam dei substantia et materia et motu caret), in naturalibus igitur rationabiliter, in mathematicis disciplinaliter, in divinis intellectualiter versari oportebit neque diduci ad imaginationes sed potius ipsam inspicere formam quae vere forma neque imago est et quae esse ipsum est et ex qua esse est. Omne namque esse ex forma est. Statua enim non secundum aes quod est materia sed secundum formam qua in eo insignita est effigies animalis dicitur, ipsumque aes non secundum terram quod est eius materia sed dicitur secundum aeris figuram. Terra quoque ipsa non secundum ἄποιον ὕλην dicitur sed secundum siccitatem gravitatemque quae sunt formae."
+    ],
+    [
+     "p",
+     "Nihil igitur secundum materiam esse dicitur sed secundum propriam formam. Sed divina substantia sine materia forma est atque ideo unum et est id quod est. Reliqua enim non sunt id quod sunt. Unum quodque enim habet esse suum ex his ex quibus est, id est ex partibus suis, et est hoc atque hoc, id est partes suae coniunctae sed non hoc vel hoc singulariter, ut cum homo terrenus constet ex anima corporeque, corpus et anima est, non vel corpus vel anima in partem; igitur non est id quod est. Quod vero non est ex hoc atque hoc sed tantum est hoc, illud vere est id quod est; et est pulcherrimum fortissimumque quia nullo nititur. Quocirca hoc vere unum in quo nullus numerus, nullum in eo aliud praeterquam id quod est. Neque enim subiectum fieri potest; forma enim est. Formae vero subiectae esse non possunt. Nam quod ceterae formae subiectae accidentibus sunt ut humanitas, non ita accidentia suscipit eo quod ipsa est, sed eo quod materia ei subiecta est; dum enim materia subiecta humanitati suscipit quodlibet accidens, ipsa hoc suscipere videtur humanitas. Forma vero quae est sine materia non poterit esse subiectum nec vero inesse materiae, neque enim esset forma sed imago. Ex his enim formis quae praeter materiam sunt, istae formae venerunt quae sunt in materia et corpus efficiunt. Nam ceteras quae in corporibus sunt abutimur formas vocantes, dum imagines sint. Adsimulantur enim formis his quae non sunt in materia constitutae."
+    ],
+    [
+     "p",
+     "Nulla igitur in eo diversitas, nulla ex diversitate pluralitas, nulla ex accidentibus multitudo atque idcirco nec numerus."
+    ],
+    [
+     "h",
+     "[03]"
+    ],
+    [
+     "p",
+     "But God differs from God in no respect, so that they are not distinguished either by accidents or by substantial differences placed in a subject. But where there is no difference, there is no plurality at all, therefore no number; therefore, only unity. For when God is named a third time, when the Father and Son and Holy Spirit are invoked, three unities do not produce plurality of number in that which they themselves are, if we attend to the things numerable and not to the number itself. For there, repetition of unities makes number. But in that number which consists in numerable things, the repetition of unities and plurality by no means makes the numerous diversity of numerable things. For number is twofold: one by which we number, the other which consists in numerable things. For \"one\" is a thing; \"unity\" is that by which we say \"one.\" Again, \"two\" is in things, as men or stones; \"twoness\" is nothing but only the twoness by which two men or two stones are made. And in other things the same way. Therefore, in the number by which we number, repetition of unities makes plurality; but in the number of things, repetition of unities does not make plurality, even if I should say of the same thing: \"one sword, one blade, one weapon.\" For one sword can be recognized by so many words; for this is rather a repetition of unities than a numbering, as if we should say \"sword, blade, weapon\" — it is a certain repetition of the same thing, not a numbering of diverse things, as if I should say \"sun, sun, sun,\" I would not have made three suns but have predicated of one so many times."
+    ],
+    [
+     "p",
+     "Therefore, if God is predicated a third time of the Father and the Son and the Holy Spirit, a threefold predication does not for that reason make number. For this awaits, as has been said, those who make a distance between them by merits."
+    ],
+    [
+     "p",
+     "But for Catholics, who constitute nothing in difference and who posit the form itself as it is being, and who do not think it to be other than what it is, the repetition of the same rather than the enumeration of the diverse seems rightly to occur when it is said \"God the Father, God the Son, God the Holy Spirit, and this Trinity is one God,\" just as \"sword and blade is one weapon,\" just as \"sun, sun, sun is one sun.\""
+    ],
+    [
+     "p",
+     "But let this much be said for the present concerning that signification and demonstration by which it is shown that not every repetition of unities produces number and plurality. However, it is not said \"Father and Son and Holy Spirit\" as if they were something multivocal; for blade and sword are both the same and identical, but the Father and Son and Holy Spirit are indeed the same, but not identical. In this matter, we must consider a little. For to those asking: \"Is the Father the same as the Son?\" \"By no means,\" they say. Again: \"Is one the same as the other?\" It is denied. There is not, therefore, between them indifferentia (absence of difference) in every respect; therefore number enters in, which we have explained above to be made from the diversity of subjects. Concerning which we will consider briefly, if first we premise how each thing is predicated of God."
+    ],
+    [
+     "h",
+     "[03]"
+    ],
+    [
+     "p",
+     "Deus vero a deo nullo differt, ne vel accidentibus vel substantialibus differentiis in subiecto positis distent. Ubi vero nulla est differentia, nulla est omnino pluralitas, quare nec numerus; igitur unitas tantum. Nam quod tertio repetitur deus, cum pater ac filius et spiritus sanctus nuncupatur, tres unitates non faciunt pluralitatem numeri in eo quod ipsae sunt, si advertamus ad res numerabiles ac non ad ipsum numerum. Illic enim unitatum repetitio numerum facit. In eo autem numero qui in rebus numerabilibus constat, repetitio unitatum atque pluralitas minime facit numerabilium rerum numerosam diversitatem. Numerus enim duplex est. unus quidem quo numeramus, alter vero qui in rebus numerabilibus constat. Etenim unum res est; unitas, quo unum dicimus. Duo rursus in rebus sunt ut homines vel lapides; dualitas nihil sed tantum dualitas qua duo homines vel duo lapides fiunt. Et in ceteris eodem modo. Ergo in numero quo numeramus repetitio unitatum facit pluralitatem; in rerum vero numero non facit pluralitatem unitatum repetitio, vel si de eodem dicam \"gladius unus mucro unus ensis unus.\" Potest enim unus tot vocabulis gladius agnosci; haec enim unitatum iteratio potius est non numeratio, velut si ita dicamus \"ensis mucro gladius,\" repetitio quaedam est eiusdem non numeratio diversorum, velut si dicam \"sol sol sol,\" non tres soles effecerim sed de uno totiens praedicaverim."
+    ],
+    [
+     "p",
+     "Non igitur si de patre ac filio et spiritu sancto tertio praedicatur deus, idcirco trina praedicatio numerum facit. Hoc enim illis ut dictum est imminet qui inter eos distantiam faciunt meritorum."
+    ],
+    [
+     "p",
+     "Catholicis vero nihil in differentia constituentibus ipsamque formam ut est esse ponentibus neque aliud esse quam est ipsum quod est opinantibus recte repetitio de eodem quam enumeratio diversi videtur esse cum dicitur \"deus pater deus filius deus spiritus sanctus atque haec trinitas unus deus,\" velut \"ensis atque mucro unus gladius,\" velut \"sol sol sol unus sol.\""
+    ],
+    [
+     "p",
+     "Sed hoc interim ad eam dictum sit significationem demonstrationemque qua ostenditur non omnem unitatum repetitionem numerum pluralitatemque perficere. Non vero ita dicitur \"pater ac filius et spiritus sanctus\" quasi multivocum quiddam; nam mucro et ensis et ipse est et idem, pater vero ac filius et spiritus sanctus idem equidem est, non vero ipse. In qua re paulisper considerandum est. Requirentibus enim: \"Ipse est pater qui filius?\" \"Minime,\" inquiunt. Rursus: \"Idem alter qui alter?\" Negatur. Non est igitur inter eos in re omni indifferentia; quare subintrat numerus quem ex subiectorum diversitate confici superius explanatum est. De qua re breviter considerabimus, si prius illud, quemadmodum de deo unumquodque praedicatur, praemiserimus."
+    ],
+    [
+     "h",
+     "[04]"
+    ],
+    [
+     "p",
+     "Ten categories in all are handed down which are predicated universally of all things, that is: substantia, quality, quantity, relation, place, time, having, position, doing, suffering. These, therefore, are such as the subjects permit; for part of them, in the predication of other things, is substantia; part is in the number of accidents. But when one turns these to divine predication, all things that can be predicated are changed. Relation, however, cannot be predicated at all, for substantia in Him is not truly substantia but beyond substantia; likewise quality and the others which can come. To make the understanding of these things fuller, examples must be added."
+    ],
+    [
+     "p",
+     "For when we say \"God,\" we seem indeed to signify substantia, but that which is beyond substantia; when we say \"just,\" indeed quality, but not accidental, but that which is substantia and yet beyond substantia. For it is not one thing that He is, and another that He is just, but for God to be is the same as to be just. Likewise when it is said \"great\" or \"greatest,\" we seem indeed to signify quantity, but that which is substantia itself, such as we have said to be beyond substantia; for for God to be is the same as to be great. For concerning His form it has been shown above that He is form and truly one and without any plurality. But these categories are such that in that in which they are, they make the very being which is spoken of, separately indeed in other things, but in God conjointly and copulatively in this way: for when we say \"substantia\" (as man or God), it is said as if that of which it is predicated is itself substantia, as man or God is substantia. But there is a difference, because man is not fully man himself, and therefore not fully substantia; for what he is, he owes to others which are not man. But God is this very thing, God; for He is nothing other than what He is, and therefore He is God Himself. Again, \"just,\" which is quality, is said as if that of which it is predicated is itself this, that is, if we say \"just man\" or \"just God,\" we propose that the man himself or God himself is just; but it differs, that a man is just in one way, God in another; a man is just through participation, God is just through His own being. \"Great\" also is said of man or God, and thus as if the man himself is great or God himself is great; but man is only great, but God exists as greatness itself. The remaining categories are predicated neither of God nor of other things in the same way. For place can be predicated either of man or of God—of man as \"in the forum,\" of God as \"everywhere\"—but in such a way that the thing itself is not what is predicated of it. For man is not said to be in the forum in the same way as he is said to be white or tall, nor as if surrounded and determined by some property by which he could be designated in himself, but it is shown only where that thing is, informed by other things, through this predication."
+    ],
+    [
+     "p",
+     "But concerning God it is not so, for what is said to be everywhere seems to be said not because He is in every place (for He cannot be in place at all) but because every place is present to Him to receive Him, while He Himself is not received in place; and therefore He is said to be nowhere in place, because He is everywhere but not in place. \"Time\" is predicated in the same way, as of man \"he came yesterday,\" of God \"He always is.\" Here also, it is not said as if that very thing of which yesterday's arrival is spoken is something, but what has accrued to it according to time is predicated. But what is said of God, \"He always is,\" signifies one thing indeed, as if He was in all past, is in all present in whatever way, will be in all future. Which can be said of heaven and of other immortal bodies according to the philosophers, but not so of God. For He always is, because \"always\" in Him is of present time, and there is as much difference between our present, which is \"now,\" and the divine, as that our \"now\" makes time and sempiternity as if running, but the divine \"now,\" permanent, not moving itself and standing still, makes eternity; to which name if you add \"always,\" you will make the continual and unwearied and therefore perpetual course of that which is now, which is sempiternity."
+    ],
+    [
+     "p",
+     "Again, \"having\" and \"doing\" in the same way; for we say of man \"he runs clothed,\" of God \"possessing all things, He rules.\" Again, concerning these, nothing that is being has been said of either; but all this predication is given to externals, and all these things are in some way referred to another. We may more easily distinguish the difference of this predication in this way: he who is man or God is referred to substantia by which he is something, that is, man or God; he who is just is referred to quality by which indeed he is something, that is, just; he who is great, to quantity by which he is something, that is, great. For in other predications nothing of this sort occurs. For he who says that someone is in the forum or everywhere refers indeed to the category which is place, but not to that by which something is, as by justice one is just. Likewise when I say \"he runs\" or \"he rules\" or \"he is now\" or \"he always is,\" it is referred indeed either to doing or to time—if, however, that divine \"always\" can for the moment be called time—but not to that by which something is something, as by magnitude one is great. For position and passion ought not to be sought in God, for they do not exist."
+    ],
+    [
+     "p",
+     "Is it now clear what is the difference of predications? That some show as it were the thing itself, others as it were the circumstances of the thing; and that those which are so predicated as to show that something is the thing, others [show] not that it is but rather that something is in some way affixed externally. Therefore, let those which designate something to be be called predications according to the thing itself (secundum rem). When these are said of things that are subjects, they are called accidents according to the thing; but when they are said of God, who is not a subject, the predication is called according to the substantia of the thing."
+    ],
+    [
+     "h",
+     "[04]"
+    ],
+    [
+     "p",
+     "Decem omnino praedicamenta traduntur quae de rebus omnibus universaliter praedicantur, id est substantia, qualitas, quantitas, ad aliquid, ubi, quando, habere, situm esse, facere, pati. Haec igitur talia sunt qualia subiecta permiserint; nam pars eorum in reliquarum rerum praedicatione substantia est, pars in accidentium numero est. At haec cum quis in divinam verterit praedicationem, cuncta mutantur quae praedicari possunt. Ad aliquid vero omnino non potest praedicari, nam substantia in illo non est vere substantia sed ultra substantiam; item qualitas et cetera quae venire queunt. Quorum ut amplior fiat intellectus exempla subdenda sunt."
+    ],
+    [
+     "p",
+     "Nam cum dicimus \"deus,\" substantiam quidem significare videmur sed eam quae sit ultra substantiam; cum vero \"iustus,\" qualitatem quidem sed non accidentem sed eam quae sit substantia sed ultra substantiam. Neque enim aliud est quod est, aliud est quod iustus est sed idem est esse deo quod iusto. Item cum dicitur \"magnus vel maximus,\" quantitatem quidem significare videmur sed eam quae sit ipsa substantia, talis qualem esse diximus ultra substantiam; idem est enim esse deo quod magno. De forma enim eius superius monstratum est quoniam is sit forma et unum vere nec ulla pluralitas. Sed haec praedicamenta talia sunt, ut in quo sint ipsum esse faciant quod dicitur, divise quidem in ceteris, in deo vero coniuncte atque copulate hoc modo: nam cum dicimus \"substantia\" (ut homo vel deus), ita dicitur quasi illud de quo praedicatur ipsum sit substantia, ut substantia homo vel deus. Sed distat, quoniam homo non integre ipsum homo est ac per hoc nec substantia; quod enim est, aliis debet quae non sunt homo. Deus vero hoc ipsum deus est nihil enim aliud est nisi quod est, ac per hoc ipsum deus est. Rursus \"iustus,\" quod est qualitas, ita dicitur quasi ipse hoc sit de quo praedicatur, id est si dicamus \"homo iustus vel deus iustus,\" ipsum hominem vel deum iustos esse proponimus; sed differt, quod homo alter, alter iustus, deus vero idem ipsum est quod est iustum. \"Magnus\" etiam homo vel deus dicitur atque ita quasi ipse sit homo magnus vel deus magnus; sed homo tantum magnus, deus vero ipsum magnus existit. Reliqua vero neque de deo neque de ceteris praedicantur. Nam ubi vel de homine vel de deo praedicari potest, de homine ut in foro, de deo ut ubique sed ita ut non quasi ipsa sit res id quod praedicatur de qua dicitur. Non enim ita homo dicitur esse in foro quemadmodum esse albus vel longus nec quasi circumfusus et determinatus proprietate aliqua qua designari secundum se possit sed tantum quo sit illud aliis informatum rebus per hanc praedicationem ostenditur."
+    ],
+    [
+     "p",
+     "De deo vero non ita, nam quod ubique est ita dici videtur non quod in omni sit loco (omnino enim in loco esse non potest) sed quod omnis ei locus adsit ad eum capiendum, cum ipse non suscipiatur in loco; atque ideo nusquam in loco esse dicitur, quoniam ubique est sed non in loco. \"Quando\" vero eodem praedicatur modo, ut de homine heri venit, de deo semper est. Hic quoque non quasi esse aliquid dicitur illud ipsum de quo hesternus dicitur adventus sed quid ei secundum tempus accesserit praedicatur. Quod vero de deo dicitur \"semper est,\" unum quidem significat, quasi omni praeterito fuerit, omni quoquo modo sit praesenti est, omni futuro erit. Quod de caelo et de ceteris immortalibus corporibus secundum philosophos dici potest, at de deo non ita. Semper enim est, quoniam \"semper\" praesentis est in eo temporis tantumque inter nostrarum rerum praesens, quod est nunc, interest ac divinarum, quod nostrum \"nunc\" quasi currens tempus facit et sempiternitatem, divinum vero \"nunc\" permanens neque movens sese atque consistens aeternitatem facit; cui nomini si adicias \"semper,\" facies eius quod est nunc iugem indefessumque ac per hoc perpetuum cursum quod est sempiternitas."
+    ],
+    [
+     "p",
+     "Rursus habere vel facere eodem modo; dicimus enim \"vestitus currit\" de homine, de deo \"cuncta possidens regit.\" Rursus de eo nihil quod est esse de utrisque dictum est. Sed haec omnis praedicatio exterioribus datur omniaque haec quodam modo referuntur ad aliud. Cuius praedicationis differentiam sic facilius internoscimus: qui homo est vel deus refertur ad substantiam qua est aliquid, id est homo vel deus; qui iustus est refertur ad qualitatem qua scilicet est aliquid, id est iustus; qui magnus ad quantitatem qua est aliquid, id est magnus. Nam in ceteris praedicationibus nihil tale est. Qui enim dicit esse aliquem in foro vel ubique, refert quidem ad praedicamentum quod est ubi sed non quo aliquid est velut iustitia iustus. Item cum dico \"currit\" vel \"regit\" vel \"nunc est\" vel \"semper est,\" refertur quidem vel ad facere vel ad tempus – si tamen interim divinum illud semper tempus dici potest – sed non quo aliquo aliquid est velut magnitudine magnum. Nam situm passionemque requiri in deo non oportet, neque enim sunt."
+    ],
+    [
+     "p",
+     "Iamne patet quae sit differentia praedicationum? Quod aliae quidem quasi rem monstrant aliae vero quasi circumstantias rei; quodque illa quae ita praedicantur, ut esse aliquid rem ostendant, illa vero ut non esse sed potius extrinsecus aliquid quodam modo affigant. Illa igitur, quae aliquid esse designant, secundum rem praedicationes vocentur. Quae cum de rebus subiectis dicuntur, vocantur accidentia secundum rem; cum vero de deo qui subiectus non est, secundum substantiam rei praedicatio nuncupatur."
+    ],
+    [
+     "h",
+     "[05]"
+    ],
+    [
+     "p",
+     "Come now, let us examine relations (relativa), on account of which we have undertaken all that has been said in this disputation; for these especially do not seem to make a predication according to themselves, since they are clearly seen to consist from the advent of something external. Come then, since master and servant are relatives, let us see whether it is so that the predication is according to itself or not."
+    ],
+    [
+     "p",
+     "But if you take away the servant, you have also taken away the master; but not also if you take away whiteness, have you taken away the white thing—but there is a difference, because whiteness is an accident to the white thing, and when it is taken away, the white thing undoubtedly perishes. But in the case of master, if you take away the servant, the name by which he was called master perishes; but the servant is not an accident to the master as whiteness is to the white thing, but rather a certain power by which the servant is restrained. Since this perishes when the servant is taken away, it is established that it does not happen to the master through himself but through a kind of external access of servants."
+    ],
+    [
+     "p",
+     "Therefore, it cannot be said that a relative predication either adds anything, or diminishes, or changes anything of the thing of which it is said according to itself. This whole [predication] consists not in that which is being, but in that which is being in some way disposed in comparison to another; and not always to another, but sometimes to the same."
+    ],
+    [
+     "p",
+     "Come, let someone stand still. If I approach him on the right, he will be on the left compared to me—not that he himself is left, but that I have approached on the right. Again, I approach on the left, likewise he becomes on the right—not that he is through himself on the right as he would be white or tall, but that he becomes on the right by my approaching, and that which he is comes from me and is from me, but by no means from himself."
+    ],
+    [
+     "p",
+     "Therefore, those [predications] which do not make a predication according to the property of any thing in that which it itself is, can alter or change nothing, and they vary the essence in no way at all. Therefore, if Father and Son are spoken relatively, and they differ in nothing else, as has been said, except by relatio alone, but relatio is not predicated of that of which it is predicated as if it itself were that thing and according to the thing of which it is said, it will not make alteritas of the things of which it is said but, if it can be said—in that way indeed which could scarcely be understood has been interpreted—of the personae. For it is altogether a great truth of the rule that in incorporeal things distinctions are made by differences, not by places. Nor can it be said that something accrued to God that He might become Father; for He did not begin at any time to be Father, since the production of the Son is indeed substantial to Him, but the relative predication of Father is not. And if we remember all the statements made earlier about God, let us think thus: that from God the Father proceeded indeed God the Son, and from both the Holy Spirit; these, since they are incorporeal, do not differ by places at all. But since the Father is God and the Son is God and the Holy Spirit is God, but God has no differences by which He differs from God, He differs from none of them."
+    ],
+    [
+     "p",
+     "But where differences are absent, plurality is absent; where plurality is absent, unity is present. But nothing else could be begotten from God except God; and in numerable things, the repetition of unities does not in every way produce plurality. Therefore, the unity of the three is properly established."
+    ],
+    [
+     "h",
+     "[05]"
+    ],
+    [
+     "p",
+     "Age nunc de relativis speculemur pro quibus omne quod dictum est sumpsimus ad disputationem; maxime enim haec non videntur secundum se facere praedicationem quae perspicue ex alieno adventu constare perspiciuntur. Age enim, quoniam dominus ac servus relativa sunt, videamus utrumne ita sit ut secundum se sit praedicatio an minime."
+    ],
+    [
+     "p",
+     "Atqui si auferas servum, abstuleris et dominum; at non etiam si auferas albedinem, abstuleris quoque album sed interest, quod albedo accidit albo, qua sublata perit nimirum album. At in domino, si servum auferas, perit vocabulum quo dominus vocabatur; sed non accidit servus domino ut albedo albo sed potestas quaedam qua servus coercetur. Quae quoniam sublato deperit servo, constat non eam per se domino accidere sed per servorum quodam modo extrinsecus accessum."
+    ],
+    [
+     "p",
+     "Non igitur dici potest praedicationem relativam quidquam rei de qua dicitur secundum se vel addere vel minuere vel mutare. Quae tota non in eo quod est esse consistit sed in eo quod est in comparatione aliquo modo se habere, nec semper ad aliud sed aliquotiens ad idem."
+    ],
+    [
+     "p",
+     "Age enim stet quisquam. Ei igitur si accedam dexter, erit ille sinister ad me comparatus, non quod ille ipse sinister sit sed quod ego dexter accesserim. Rursus ego sinister accedo, item ille fit dexter, non quod ita sit per se dexter velut albus ac longus sed quod me accedente fit dexter atque id quod est a me et ex me est, minime vero ex sese."
+    ],
+    [
+     "p",
+     "Quare quae secundum rei alicuius in eo quod ipsa est proprietatem non faciunt praedicationem, nihil alternare vel mutare queunt nullamque omnino variare essentiam. Quocirca si pater ac filius ad aliquid dicuntur nihilque aliud ut dictum est differunt nisi sola relatione, relatio vero non praedicatur ad id de quo praedicatur quasi ipsa sit et secundum rem de qua dicitur, non faciet alteritatem rerum de qua dicitur sed, si dici potest, quo quidem modo id quod vix intellegi potuit interpretatum est, personarum. Omnino enim magna regulae est veritas in rebus incorporalibus distantias effici differentiis non locis. Neque accessisse dici potest aliquid deo, ut pater fieret; non enim coepit esse umquam pater eo quod substantialis quidem ei est productio filii, relativa vero praedicatio patris. Ac si meminimus omnium in prioribus de deo sententiarum, ita cogitemus processisse quidem ex deo patre filium deum et ex utrisque spiritum sanctum; hos, quoniam incorporales sint, minime locis distare. Quoniam vero pater deus et filius deus et spiritus sanctus deus, deus vero nullas habet differentias quibus differat ab deo, a nullo eorum differt."
+    ],
+    [
+     "p",
+     "Differentiae vero ubi absunt, abest pluralitas; ubi abest pluralitas, adest unitas. Nihil autem aliud gigni potuit ex deo nisi deus; et in rebus numerabilibus repetitio unitatum non facit modis omnibus pluralitatem. Trium igitur idonee constituta est unitas."
+    ],
+    [
+     "h",
+     "[06]"
+    ],
+    [
+     "p",
+     "But since no relatio can be referred to itself, for that reason that which is without relatio is a predication according to itself; there is made indeed a numerosity of Trinity in that which is the predication of relatio, but unity is preserved in that which is indifferentia (absence of difference) either of substantia or of operation or altogether of that predication which is said according to itself."
+    ],
+    [
+     "p",
+     "Thus, therefore, substantia contains unity, relatio multiplies Trinity; and therefore those things which are of relatio are brought forth singly and separately. For the Father is not the same who is the Son, nor are both the same who is the Holy Spirit. Yet the same God is Father and Son and Holy Spirit, the same just, the same good, the same great, the same all things which can be predicated according to themselves. Certainly it must be known that a relative predication is not always such that it is always predicated to something different, as servant is to master; for they differ. For every equal is equal to an equal, and like is like to like, and the same is the same to that which is the same; and such is the relatio in the Trinity of Father to Son and of both to the Holy Spirit, as that which is the same to that which is the same. But if this cannot be found in all other things, this is caused by alteritas which is kindred to perishable things. But we ought not to be led away by any imagination, but to be raised by simple intellect, and to approach each thing with intellect as it can be understood."
+    ],
+    [
+     "p",
+     "But enough has been said concerning the proposed question. Now the subtlety of the question awaits the norm of your judgment; the authority of your pronouncement will decide whether these things have been correctly traversed or not. But if, with divine grace aiding, we have provided suitable aids of arguments to the judgment of the faith, which is of itself most firmly founded on its foundations, the joy of the completed work will return there whence the effect came. But if humanity has not been able to ascend beyond itself, prayers will supply what weakness withdraws."
+    ],
+    [
+     "h",
+     "[06]"
+    ],
+    [
+     "p",
+     "Sed quoniam nulla relatio ad se ipsum referri potest, idcirco quod ea secundum se ipsum est praedicatio quae relatione caret, facta quidem est trinitatis numerositas in eo quod est praedicatio relationis, servata vero unitas in eo quod est indifferentia vel substantiae vel operationis vel omnino eius quae secundum se dicitur praedicationis."
+    ],
+    [
+     "p",
+     "Ita igitur substantia continet unitatem, relatio multiplicat trinitatem; atque ideo sola singillatim proferuntur atque separatim quae relationis sunt. Nam idem pater qui filius non est nec idem uterque qui spiritus sanctus. Idem tamen deus est pater et filius et spiritus sanctus, idem iustus idem bonus idem magnus idem omnia quae secundum se poterunt praedicari. Sane sciendum est non semper talem esse relativam praedicationem, ut semper ad differens praedicetur, ut est servus ad dominum; differunt enim. Nam omne aequale aequali aequale est et simile simili simile est et idem ei quod est idem idem est; et similis est relatio in trinitate patris ad filium et utriusque ad spiritum sanctum ut eius quod est idem ad id quod est idem. Quod si id in cunctis aliis rebus non potest inveniri, facit hoc cognata caducis rebus alteritas. Nos vero nulla imaginatione diduci sed simplici intellectu erigi et ut quidque intellegi potest ita aggredi etiam intellectu oportet."
+    ],
+    [
+     "p",
+     "Sed de proposita quaestione satis dictum est. Nunc vestri normam iudicii exspectat subtilitas quaestionis; quae utrum recte decursa sit an minime, vestrae statuet pronuntiationis auctoritas. Quod si sententiae fidei fundamentis sponte firmissimae opitulante gratia divina idonea argumentorum adiumenta praestitimus, illuc perfecti operis laetitia remeabit unde venit effectus. Quod si ultra se humanitas nequiit ascendere, quantum imbecillitas subtrahit vota supplebunt."
+    ]
+   ],
+   "works": [
+    "boethius-boeth-utrum",
+    "boethius-boeth-hebd",
+    "boethius-boeth-fide"
+   ],
+   "dates": "c. 480 – 524"
+  },
+  "leo": {
+   "key": "leo",
+   "name": "Leo the Great",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "Pope Leo I was the first Bishop of Rome to be called \"the Great.\" He was a towering figure who defined the modern papacy, asserting both the spiritual supremacy of Rome and its role as a protector of Western civilization during the collapse of the Roman Empire."
+    ],
+    [
+     "h",
+     "Early Life: The Roman Aristocrat"
+    ],
+    [
+     "p",
+     "Little is known of Leo’s early life, though he was likely born in Tuscany and raised in Rome. Before becoming Pope, he was a highly respected Deacon and a key diplomatic advisor to previous popes and emperors."
+    ],
+    [
+     "p",
+     "Election in Absence: In 440 AD, while he was away in Gaul on a mission to settle a dispute between two Roman generals, he was elected Pope. This demonstrated the immense trust the Roman people and clergy placed in his leadership."
+    ],
+    [
+     "h",
+     "The Defender of Rome: Confronting Barbarians"
+    ],
+    [
+     "p",
+     "Leo lived during the \"Vandal Century,\" when the Western Roman Empire was crumbling under the weight of Germanic invasions. He famously stepped into the power vacuum left by weak emperors."
+    ],
+    [
+     "p",
+     "Facing Attila the Hun (452 AD): When Attila and his \"Scourge of God\" army marched on Rome, Leo traveled to meet him in person. Legend says he persuaded Attila to turn back, sparing the city from destruction."
+    ],
+    [
+     "p",
+     "Negotiating with the Vandals (455 AD): When Gaiseric and the Vandals eventually sacked Rome, Leo could not stop the invasion, but he successfully negotiated to prevent the slaughter of the population and the burning of the city’s major basilicas."
+    ],
+    [
+     "p",
+     "Theological Masterpiece: The \"Tome of Leo\""
+    ],
+    [
+     "p",
+     "Leo’s greatest theological contribution was resolving the massive conflict over the nature of Christ. At the time, the Eastern Church was divided over whether Christ had one nature or two."
+    ],
+    [
+     "p",
+     "The Tome (Tome ad Flavianum): Leo wrote a definitive letter (the Tome) explaining that Christ is one person with two distinct natures (divine and human)."
+    ],
+    [
+     "p",
+     "Council of Chalcedon (451 AD): When his letter was read at this ecumenical council, the gathered bishops famously cried out, \"Peter has spoken through Leo!\" This established the \"Chalcedonian Definition,\" which remains the standard of Christian orthodoxy for Catholics, Orthodox, and most Protestants today."
+    ],
+    [
+     "h",
+     "Defining the Papacy"
+    ],
+    [
+     "p",
+     "Leo was the first to fully articulate the Petrine Doctrine. He argued that the Pope is the \"heir\" (the indignus haeres) to the authority given by Jesus to Saint Peter. This transformed the papacy from a localized office into a universal, authoritative voice for the entire Church."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Leo was a bridge between the ancient world and the medieval world. By the time he died, he had saved Rome from physical destruction twice and saved the Church from a major theological schism. He was declared a Doctor of the Church in 1754."
+    ]
+   ],
+   "works": [
+    "leo-main"
+   ],
+   "dates": "c. 400 – 461"
+  },
+  "agatho": {
+   "key": "agatho",
+   "name": "Agatho",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "Pope Agatho (c. 577–681 AD) is a fascinating figure often remembered for two things: his incredible longevity (legend says he was over 100 years old) and his decisive role in ending the last great Christological heresy of the early Church."
+    ],
+    [
+     "h",
+     "Background: The \"Greek\" Pope from Sicily"
+    ],
+    [
+     "p",
+     "Agatho was likely born in Sicily to wealthy parents. Following their death, he distributed his inheritance to the poor and entered a monastery in Palermo."
+    ],
+    [
+     "p",
+     "A Late Bloomer: He was elected Pope in 678 AD at an extremely advanced age. Despite his years, he was noted for his cheerfulness and intellectual vigor, earning him the epithet Thaumaturgus (Wonderworker) due to the many miracles attributed to him."
+    ],
+    [
+     "p",
+     "The Sicilian Influence: During this era, many popes were of Greek or Sicilian descent, acting as a bridge between the Latin West and the Byzantine East."
+    ],
+    [
+     "h",
+     "The Monothelite Controversy"
+    ],
+    [
+     "p",
+     "The burning issue of Agatho’s reign was Monothelitism. This was a \"compromise\" heresy which argued that while Christ had two natures (divine and human), He had only one will (thelema)."
+    ],
+    [
+     "p",
+     "The Political Stakes: The Byzantine Emperors supported this view to keep peace between different factions of the Empire."
+    ],
+    [
+     "p",
+     "Agatho’s Letter: Much like Leo the Great before him, Agatho sent a dogmatic letter to Constantinople. He argued that if Christ has two natures, He must have two wills—a divine will and a human will—otherwise, His humanity would be incomplete."
+    ],
+    [
+     "p",
+     "The Sixth Ecumenical Council (680–681 AD): Agatho’s legates carried his letter to the Third Council of Constantinople. When it was read, the bishops again shouted, \"Peter has spoken through Agatho!\" just as they had for Leo."
+    ],
+    [
+     "h",
+     "Key Contributions"
+    ],
+    [
+     "p",
+     "Though his reign was short (only about two and a half years), his impact on Church law and theology was definitive."
+    ],
+    [
+     "p",
+     "Restoring Wilfrid of York: Agatho intervened in the English Church, restoring St. Wilfrid to his see after he had been unjustly deposed. This strengthened the link between the fledgling English Church and the authority of Rome."
+    ],
+    [
+     "p",
+     "The \"Infallibility\" Foundation: In his letter to the Emperor, Agatho made a bold claim: that the Church of Rome had never turned aside from the path of apostolic tradition and would remain stainless until the end of time. This is cited by later theologians as an early development of the doctrine of Papal Infallibility."
+    ],
+    [
+     "p",
+     "Financial Reform: He was known for personally managing the Church's treasury to ensure that funds were used for the poor and for the maintenance of Rome’s crumbling infrastructure."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Agatho died shortly after the Council of Constantinople ended, but before the news of its success reached Rome. He is venerated as a saint by both the Catholic and Eastern Orthodox Churches. He is the patron saint of his home city, Palermo."
+    ]
+   ],
+   "works": [
+    "agatho-main"
+   ],
+   "dates": "c. 577 – 681"
+  },
+  "anselm": {
+   "key": "anselm",
+   "name": "Anselm of Canterbury",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "(c. 1033–1109 AD), Anselm of Canterbury is celebrated as the \"Father of Scholasticism.\" He was a Benedictine monk, philosopher, and prelate who famously defined the theological endeavor as fides quaerens intellectum—\"faith seeking understanding.\""
+    ],
+    [
+     "h",
+     "Early Life: From Aosta to Bec"
+    ],
+    [
+     "p",
+     "Anselm was born into a noble family in Aosta, in the Italian Alps. After a period of wandering and friction with his father, he was drawn to the intellectual fame of the Abbey of Bec in Normandy."
+    ],
+    [
+     "p",
+     "The Disciple of Lanfranc: At Bec, he studied under the great scholar Lanfranc. Anselm eventually succeeded him as Abbot, turning the monastery into the premiere center of learning in Europe."
+    ],
+    [
+     "p",
+     "The Reluctant Archbishop: In 1093, he was forced—literally having the pastoral staff pressed into his hand—to become the Archbishop of Canterbury under the English King William Rufus."
+    ],
+    [
+     "h",
+     "The Conflict of Church and State"
+    ],
+    [
+     "p",
+     "Anselm’s time in England was defined by the Investiture Controversy. He spent much of his archbishopric in exile because he refused to allow the King to interfere in Church appointments."
+    ],
+    [
+     "p",
+     "Defiance of William Rufus: Anselm insisted that his allegiance to the Pope came before his allegiance to the King."
+    ],
+    [
+     "p",
+     "Exile: He was banished twice, during which time he traveled to Rome and wrote some of his most profound theological treatises."
+    ],
+    [
+     "p",
+     "The Compromise of 1107: Eventually, a middle ground was reached that limited royal power over the clergy, setting a precedent for the independence of the Church in England."
+    ],
+    [
+     "h",
+     "Theological Contributions"
+    ],
+    [
+     "p",
+     "Anselm is most famous for two groundbreaking intellectual \"proofs\" that shifted the course of Western philosophy."
+    ],
+    [
+     "h",
+     "1. The Ontological Argument"
+    ],
+    [
+     "p",
+     "In his work Proslogion, Anselm sought a single, logical proof for the existence of God."
+    ],
+    [
+     "p",
+     "The Definition: He defined God as \"that than which nothing greater can be conceived\" (aliquid quo nihil maius cogitari possit)."
+    ],
+    [
+     "p",
+     "The Logic: He argued that if God exists only in the mind, we could conceive of something greater (a God who exists in reality). Therefore, to be the \"greatest conceivable being,\" God must exist in reality."
+    ],
+    [
+     "h",
+     "2. The Satisfaction Theory of Atonement"
+    ],
+    [
+     "p",
+     "In his masterpiece Cur Deus Homo (\"Why God Became Man\"), he revolutionized how the West understood the death of Jesus."
+    ],
+    [
+     "p",
+     "The Problem: Humanity's sin is an infinite insult to God's honor. Humans owe a debt they cannot pay; God could pay it, but as a non-human, He doesn't \"owe\" it."
+    ],
+    [
+     "p",
+     "The Solution: Only a God-Man (Jesus) has both the ability (as God) and the obligation (as Man) to pay the debt. His death \"satisfies\" divine justice."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Anselm was declared a Doctor of the Church in 1720. Unlike earlier theologians who relied heavily on quoting Scripture or the Church Fathers, Anselm attempted to prove Christian truths through \"pure reason\" (sola ratione). This paved the way for the high intellectualism of the later Middle Ages."
+    ]
+   ],
+   "works": [
+    "anselm-cur-deus",
+    "anselm-proslogion",
+    "anselm-monologion",
+    "anselm-processione",
+    "anselm-fide-trin",
+    "anselm-concordia",
+    "anselm-conceptu",
+    "anselm-casu",
+    "anselm-veritate",
+    "anselm-arbitrio",
+    "anselm-waleran"
+   ],
+   "dates": "1033 – 1109"
+  },
+  "vincent": {
+   "key": "vincent",
+   "name": "Vincent of Lérins",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "(died c. 445 AD), Vincent of Lérins was a 5th-century monk and theologian who provided the Church with its most famous \"litmus test\" for truth. Living in an era of theological chaos following the death of Augustine, Vincent sought a way to distinguish ancient truth from modern error."
+    ],
+    [
+     "h",
+     "Early Life and the \"Quiet\" Island"
+    ],
+    [
+     "p",
+     "Little is known of Vincent’s early life, other than that he was a soldier before seeking a \"purer\" life. He retired to the Monastery of Lérins, a famous center of learning located on a small island off the coast of modern-day Cannes, France."
+    ],
+    [
+     "p",
+     "The Commonitorium: Under the pseudonym \"Peregrinus\" (The Pilgrim), he wrote his masterpiece, the Commonitorium (The Memorandum). He wrote it not as a grand treatise for the world, but as a personal aid to his own memory, helping him navigate the complex debates of his time."
+    ],
+    [
+     "h",
+     "The Vincentian Canon: The Gold Standard"
+    ],
+    [
+     "p",
+     "Vincent is immortalized for a single, powerful sentence—a triple-pronged test for Christian orthodoxy known as the Vincentian Canon:"
+    ],
+    [
+     "p",
+     "\"In the Catholic Church itself, all possible care must be taken, that we hold that faith which has been believed everywhere, always, and by all.\" (Quod ubique, quod semper, quod ab omnibus creditum est.)"
+    ],
+    [
+     "p",
+     "This \"Triple Test\" was designed to stop innovators from introducing new doctrines. For a teaching to be valid, it needed:"
+    ],
+    [
+     "p",
+     "Ubiquity (Everywhere): It must be the faith of the whole world."
+    ],
+    [
+     "p",
+     "Antiquity (Always): It must not be a recent invention."
+    ],
+    [
+     "p",
+     "Consent (By All): It must be the agreed-upon teaching of the bishops and teachers."
+    ],
+    [
+     "h",
+     "The Concept of \"Organic\" Development"
+    ],
+    [
+     "p",
+     "One of Vincent’s most brilliant (and often overlooked) contributions was his explanation of how doctrine can \"grow\" without \"changing.\""
+    ],
+    [
+     "p",
+     "The Seed Analogy: He argued that theology is like a human body or a seed. A child becomes an adult, and a seed becomes a plant, yet the identity remains the same."
+    ],
+    [
+     "p",
+     "Correction vs. Innovation: For Vincent, the Church can clarify or \"polish\" a doctrine over time (as it did with the Trinity), but it can never add something that wasn't already there in \"seed form.\""
+    ],
+    [
+     "h",
+     "Legacy and Controversy"
+    ],
+    [
+     "p",
+     "Vincent is sometimes labeled a \"Semi-Pelagian\" because he was wary of some of Augustine’s more extreme views on predestination, which he felt failed the \"Antiquity\" test. However, his Canon became the bedrock of Roman Catholic, Eastern Orthodox, and Anglican thought."
+    ]
+   ],
+   "works": [
+    "vincent-commonitorium"
+   ],
+   "dates": "died before 450"
+  },
+  "alcuin": {
+   "key": "alcuin",
+   "name": "Alcuin",
+   "group": "orthodox",
+   "bio": [
+    [
+     "p",
+     "(though commonly called Alcuinus Eboracensis, c. 735–804 AD), Alcuin of York was the intellectual engine behind the Carolingian Renaissance. He served as the primary advisor to Charlemagne and was responsible for transforming the Frankish Empire from a collection of warrior tribes into a sophisticated Christian civilization."
+    ],
+    [
+     "h",
+     "Early Life: The Light from the North"
+    ],
+    [
+     "p",
+     "Alcuin was born in Northumbria (northern England) and educated at the Cathedral School of York, which was then the finest center of learning in Western Europe."
+    ],
+    [
+     "p",
+     "The Disciple of Bede: Alcuin was a product of the tradition of the Venerable Bede. He became the master of the York school and the librarian of its famous collection of manuscripts."
+    ],
+    [
+     "p",
+     "The Meeting with Charlemagne: In 781 AD, while traveling to Rome, Alcuin met Charlemagne in Parma. The King was so impressed by Alcuin’s intellect that he invited him to lead the Palace School at Aachen, effectively making him the \"Minister of Education\" for the entire Empire."
+    ],
+    [
+     "h",
+     "Architect of the Carolingian Renaissance"
+    ],
+    [
+     "p",
+     "Alcuin’s primary mission was to standardize and preserve the Latin tradition which had been fractured by the \"Dark Ages.\""
+    ],
+    [
+     "p",
+     "The Seven Liberal Arts: He organized the curriculum into the Trivium (Grammar, Rhetoric, Logic) and the Quadrivium (Arithmetic, Geometry, Music, Astronomy). This structure became the bedrock of Western education for the next millennium."
+    ],
+    [
+     "p",
+     "Carolingian Minuscule: Under his direction, the scriptoria (writing rooms) developed a new, legible handwriting style known as Carolingian Minuscule. This script is the direct ancestor of the lowercase letters we use today."
+    ],
+    [
+     "p",
+     "Biblical Standardization: He undertook a massive project to produce a corrected and standardized version of the Latin Vulgate, ensuring that every church in the Empire used the same, accurate text of the Bible."
+    ],
+    [
+     "h",
+     "Theological Contributions: Fighting Adoptionism"
+    ],
+    [
+     "p",
+     "While primarily an educator, Alcuin was a formidable defender of the orthodox faith against Adoptionism, a heresy arising in Spain which claimed that Jesus was the \"adopted\" son of God in his humanity."
+    ],
+    [
+     "p",
+     "The Defender of Chalcedon: Alcuin wrote several treatises (such as Adversus Felicem) defending the \"Two Natures\" of Christ, drawing heavily on the works of Hilary of Poitiers and Leo the Great to prove that Christ was the true Son of God from the moment of conception."
+    ],
+    [
+     "p",
+     "Liturgical Reform: He revised the Roman Lectionary and added many of the prayers and feasts we still recognize today (including the widespread adoption of All Saints' Day)."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Alcuin was the bridge between the late-antique world of Boethius and the high-medieval world of Anselm and Bonaventure. By establishing schools across Europe and preserving classical texts, he ensured that the Latin theological and philosophical tradition did not die out during the chaotic 8th century."
+    ],
+    [
+     "p",
+     "He eventually retired to the Abbey of Saint Martin at Tours, where he died in 804 AD."
+    ],
+    [
+     "p",
+     "BEATI FLACCI ALBINI\nSEU ALCUINI\nCAROLI MAGNI MAGISTRI\nOPERUM PARS TERTIA. - OPUSCULA DOGMATICA."
+    ],
+    [
+     "p",
+     "FIRST OPUSCLE\nON THE FAITH OF THE HOLY AND UNDIVIDED TRINITY\nTO THE GLORIOUS EMPEROR CHARLEMAGNE, DEVOTED TO GOD"
+    ]
+   ],
+   "works": [
+    "alcuin-alc-fide",
+    "alcuin-alc-quaest",
+    "alcuin-alc-felix",
+    "alcuin-alc-anima",
+    "alcuin-alc-elipand"
+   ],
+   "dates": "c. 735 – 804"
+  },
+  "victorinus": {
+   "key": "victorinus",
+   "name": "Victorinus of Poetovio",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "He was the Bishop of Pettau (in modern-day Slovenia) and holds the distinction of being the first known Latin biblical exegete. While his contemporaries often still wrote in Greek, Victorinus began the monumental task of creating a Latin Theological Vocabulary."
+    ],
+    [
+     "p",
+     "His merit lies in bridging the gap between the raw, literalist expectations of the early Church and the sophisticated, systematic \"Recapitulation\" theories of the later Latin Fathers."
+    ],
+    [
+     "h",
+     "The Pioneer of Latin Exegesis"
+    ],
+    [
+     "p",
+     "Victorinus lived during the transition from the persecutions of Diocletian to the peace of Constantine. He died a martyr around 304 AD, but his intellectual contribution was the \"raw material\" for the great Latin synthesis to come."
+    ],
+    [
+     "p",
+     "Textual Foundation: He was the first to write Latin commentaries on Genesis, Exodus, Leviticus, Isaiah, Ezekiel, Habakkuk, and most notably, the Apocalypse."
+    ],
+    [
+     "p",
+     "The Jerome Connection: St. Jerome admired Victorinus’s zeal and utilized his commentaries as primary sources, despite famously critiquing his Latin style as \"simple.\" Victorinus proved that the Latin language was capable of handling complex biblical mystery."
+    ],
+    [
+     "h",
+     "Historical Merit: The Septenary Order"
+    ],
+    [
+     "p",
+     "Victorinus’s most significant contribution to Western thought was his focus on the number Seven as the structural blueprint of the cosmos and the scriptural text."
+    ],
+    [
+     "p",
+     "Numerical Symbolism: In his Commentary on the Apocalypse, he argued that the seven days of creation, the seven spirits before the throne, and the seven churches were not mere coincidences but the \"Divine Architecture\" of the universe."
+    ],
+    [
+     "p",
+     "The Mystery of the Sabbath: He viewed the Sabbath not just as a day of rest, but as the \"Image of the Age to Come.\" To Victorinus, time itself was a ladder leading toward the \"Eighth Day\" of eternity."
+    ],
+    [
+     "h",
+     "The Theory of Recapitulation"
+    ],
+    [
+     "p",
+     "Perhaps his most lasting merit was the formalization of Recapitulation (recapitulatio) in Latin exegesis."
+    ],
+    [
+     "p",
+     "Non-Linear Logic: He realized that the Bible, particularly the Book of Revelation, does not move in a straight chronological line."
+    ],
+    [
+     "p",
+     "The Cyclic Pattern: He proposed that the Holy Spirit repeats the same mysteries under different symbols—such as the seven seals, the seven trumpets, and the seven bowls—to provide a multi-layered understanding of the same event. This logical tool allowed the West to move away from literalist \"End Times\" fanaticism and toward a more symbolic, structural reading of history."
+    ],
+    [
+     "h",
+     "The \"Correction\" of Millenarianism"
+    ],
+    [
+     "p",
+     "Early in his life, Victorinus held to \"Chiliasm\" (the belief in a literal 1,000-year earthly kingdom). However, as he matured and encountered the rising influence of allegorical thought, he corrected his own view."
+    ],
+    [
+     "p",
+     "From Flesh to Spirit: He moved toward seeing the \"Kingdom\" as the Church currently existing in the world."
+    ],
+    [
+     "p",
+     "Structural Influence: This shift was essential for the later Latin tradition. It allowed the West to stop looking for a physical revolution and start looking for the Internal Ascent. He paved the way for Augustine’s City of God by proving that the \"New Jerusalem\" is a spiritual and ecclesiastical reality."
+    ],
+    [
+     "h",
+     "Summary of Merit"
+    ],
+    [
+     "p",
+     "Victorinus of Petau represents the \"Foundation Stone.\" He was a man of the frontier—both geographically (on the edge of the Empire) and linguistically (forging a new language for God). He provided the \"Exemplarism\" of numbers that later thinkers would use to prove that \"all things are disposed in weight, number, and measure.\""
+    ]
+   ],
+   "works": [
+    "victorinus-apoc"
+   ],
+   "dates": "died c. 304"
+  },
+  "optatus": {
+   "key": "optatus",
+   "name": "Optatus of Milevis",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "He was the Bishop of Milevis in Numidia (modern-day Algeria). While often overshadowed by his successor, Augustine, Optatus is of monumental importance because he was the first to provide a systematic, legal, and theological defense of the Unity of the Church."
+    ],
+    [
+     "p",
+     "In the lineage you admire, Optatus is the \"Architect of the Altar.\" He was the one who corrected the \"perfectionist\" errors of his time and established the objective reality of the Sacraments."
+    ],
+    [
+     "h",
+     "The Great Crisis: The Donatist Schism"
+    ],
+    [
+     "p",
+     "Optatus lived during the height of the Donatist controversy. The Donatists argued that the Church must be composed only of \"pure\" saints and that any sacrament performed by a \"tainted\" priest (one who had wavered during Roman persecution) was invalid."
+    ],
+    [
+     "p",
+     "The Response: De Schismate Donatistarum: Around 367 AD, Optatus wrote the first major treatise against this movement. He didn't just argue from emotion; he used historical records and rigorous logic to prove that the Church's holiness does not depend on the individual priest, but on Christ."
+    ],
+    [
+     "p",
+     "Theological Magnitude: \"Ex Opere Operato\""
+    ],
+    [
+     "p",
+     "Though the specific term was formalized later, Optatus provided the \"Correction and Perfection\" of sacramental theology that Augustine would later adopt."
+    ],
+    [
+     "p",
+     "The Holiness of the Gift: Optatus argued that it is the Sacrament that is holy, not the person administering it. He famously said that the \"ministers are workers, not lords\" of the sacraments."
+    ],
+    [
+     "p",
+     "The Unity of the Chair (Cathedra): He was the first to explicitly use the Cathedra Petri (The Chair of Peter) as the visible sign of the Church's unity. To be in the \"Universal\" (Catholic) Church, one had to be in communion with the see of Peter in Rome."
+    ],
+    [
+     "p",
+     "The Church as \"Catholica\": He redefined \"Catholic\" not just as a name, but as a description of geographical totality. He mocked the Donatists for claiming the true Church was \"hidden in a corner of Africa,\" arguing that the Light of Christ must be visible ubique (everywhere)."
+    ],
+    [
+     "h",
+     "The Neoplatonic Connection: The \"Dot\" of the Church"
+    ],
+    [
+     "p",
+     "While Optatus is highly practical, he touches on a theme you appreciate: The Order of the Universe."
+    ],
+    [
+     "p",
+     "He argued that Schism is the greatest of all sins because it breaks the \"Divine Order.\""
+    ],
+    [
+     "p",
+     "Just as Neoplatonists believed that everything flows from \"The One,\" Optatus believed that all grace in the world flows through the One Body of the Church. To break that body is to disconnect the soul from the source of Light."
+    ],
+    [
+     "h",
+     "Magnitude: The Precursor to Augustine"
+    ],
+    [
+     "p",
+     "Augustine’s famous \"City of God\" and his anti-Donatist works are effectively \"Volume Two\" of the work started by Optatus."
+    ],
+    [
+     "p",
+     "Optatus provided the historical documents that Augustine used to win the legal battles against the Donatists."
+    ],
+    [
+     "p",
+     "He provided the theological distinction between the person and the office that saved the Western sacramental system."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Optatus was the first to realize that if the Church is only for the \"perfect,\" it ceases to be a hospital for the \"restless.\" By defending the objective power of the sacraments, he ensured that the \"Light\" could reach even the weakest believer through the ritual of the Altar."
+    ],
+    [
+     "h",
+     "SAINT OPTATUS OF MILEVIS, AFRICAN BISHOP"
+    ],
+    [
+     "h",
+     "ON THE SCHISM OF THE DONATISTS AGAINST PARMENIAN"
+    ]
+   ],
+   "works": [
+    "optatus-main"
+   ],
+   "dates": "fl. c. 370"
+  },
+  "jerome": {
+   "key": "jerome",
+   "name": "Jerome",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "Saint Jerome is the \"Lion of the Latin Church.\" While Augustine was the philosopher of the heart and Marius Victorinus was the architect of the Trinity, Jerome was the Master of the Word."
+    ],
+    [
+     "p",
+     "In the lineage you admire, Jerome is the \"Philological Correction.\" He is the man who ensured that the Neoplatonic and Scholastic systems were built upon the \"Hebraic Truth\" (Hebraica Veritas) rather than secondary translations."
+    ],
+    [
+     "h",
+     "The Scholar of the Desert and the Cell"
+    ],
+    [
+     "p",
+     "Jerome’s life was a tension between a deep love for Classical Cicero and a fierce devotion to Christ."
+    ],
+    [
+     "p",
+     "The Ciceronian Dream: He famously recounted a vision where he was dragged before the Judgment Seat and accused: \"Thou art a Ciceronian, not a Christian.\" This drove him to the desert of Chalcis to master Hebrew as a form of penance."
+    ],
+    [
+     "p",
+     "The Secretary to the Pope: He served Pope Damasus I in Rome, who commissioned him to produce a definitive Latin version of the Bible to replace the cluttered \"Old Latin\" versions."
+    ],
+    [
+     "h",
+     "The Masterwork: The Vulgate"
+    ],
+    [
+     "p",
+     "Jerome’s magnitude lies in his decision to bypass the Greek Septuagint and translate the Old Testament directly from the original Hebrew."
+    ],
+    [
+     "p",
+     "Hebraica Veritas: He argued that to truly know the mind of God, one must go to the \"source.\" This was a revolutionary \"correction\" at a time when most Latin Christians viewed the Greek translation as the only inspired text."
+    ],
+    [
+     "p",
+     "The Latin Standard: His translation, the Vulgate, became the linguistic \"DNA\" of Western civilization. Every term used by Bonaventure, Aquinas, and the Victorines was first weighed and measured by Jerome."
+    ],
+    [
+     "h",
+     "Theological Magnitude: The \"Bridge\" to the East"
+    ],
+    [
+     "p",
+     "Jerome was the primary channel through which the Greek Patristic tradition entered the Latin mind."
+    ],
+    [
+     "p",
+     "The Translator of Origen: Although he later broke with Origen’s more radical ideas, Jerome translated many of Origen’s homilies. This introduced the Latin West to the Allegorical Method—the idea that the Bible is a \"forest of symbols\" reflecting divine light."
+    ],
+    [
+     "p",
+     "The Defender of Virginity: His works on the ascetic life (like Adversus Helvidium) provided the theological foundation for the monastic \"ascent\" that would later be perfected by the Carthusians and Franciscans."
+    ],
+    [
+     "h",
+     "The \"Correction\" of the Neoplatonic System"
+    ],
+    [
+     "p",
+     "Jerome provided the Historical Grounding that the Neoplatonists needed."
+    ],
+    [
+     "p",
+     "While the Neoplatonists looked for the \"One,\" Jerome looked for the \"Text.\""
+    ],
+    [
+     "p",
+     "He reminded the Church that the \"Logos\" (the Word) did not just exist in the heavens, but was spoken through specific prophets, in specific languages, at specific times."
+    ],
+    [
+     "p",
+     "Without Jerome’s literal and linguistic rigor, the \"mystical ascent\" of the later Middle Ages would have lacked a scriptural map."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Jerome is the patron saint of librarians and translators. He is usually depicted with a lion (representing his fierce temper and desert life) and a cardinal's hat (though the office didn't exist then, it signifies his status as a \"Prince of the Church\")."
+    ],
+    [
+     "p",
+     "He died in Bethlehem, living in a cell near the Cave of the Nativity, literally spending his final decades at the \"Source\" of the Incarnation."
+    ],
+    [
+     "h",
+     "DIALOGUE AGAINST THE LUCHFERIANS"
+    ]
+   ],
+   "works": [
+    "jerome-luciferians",
+    "jerome-helvidius",
+    "jerome-jovinian",
+    "jerome-vigilantius",
+    "jerome-john-jerus",
+    "jerome-pelagians",
+    "jerome-apol-rufinus"
+   ],
+   "dates": "c. 347 – 420"
+  },
+  "tyconius": {
+   "key": "tyconius",
+   "name": "Tyconius",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     ", He is one of the most intellectually provocative figures in the Latin tradition. Although he belonged to the Donatist schism in North Africa, his magnitude is so great that Augustine—who spent his life fighting Donatism—effectively \"rescued\" Tyconius’s work, treating it as an indispensable manual for understanding the Word of God."
+    ],
+    [
+     "p",
+     "ITyconius is the \"Grammarian of the Apocalypse.\" He provided the structural rules that allowed the Latin Church to move away from literalist \"End Times\" fanaticism and toward the mystical, Neoplatonic internalisation of Scripture."
+    ],
+    [
+     "h",
+     "The Outsider Who Shaped the Inside"
+    ],
+    [
+     "p",
+     "Tyconius was a layman and a scholar who found himself in a paradox: he was a Donatist who believed the Donatists were wrong about the \"purity\" of the Church. He argued that the Church is a \"Bipartite Body\" (corpus bipartitum)—a mixture of saints and sinners—which eventually led to his excommunication by his own sect."
+    ],
+    [
+     "p",
+     "The Influence on Augustine: Augustine devoted a significant portion of his own work, De Doctrina Christiana (On Christian Doctrine), to explaining and praising Tyconius’s rules."
+    ],
+    [
+     "p",
+     "The Master of the Book of Revelation: Tyconius wrote the first great Latin commentary on the Apocalypse. He argued that the \"Beast\" and the \"Millennium\" were not future political events, but spiritual realities happening right now within the human soul and the Church."
+    ],
+    [
+     "h",
+     "The Seven Rules (Liber Regularum)"
+    ],
+    [
+     "p",
+     "Tyconius created the first systematic \"Key\" to the Bible. He believed the Holy Spirit spoke in a \"mystical language\" that followed seven specific logical rules. These rules became the foundation for all medieval exegesis, including that of Bede and Bonaventure."
+    ],
+    [
+     "p",
+     "Of the Lord and His Body: What is said of Christ (the Head) can often be applied to the Church (the Body)."
+    ],
+    [
+     "p",
+     "Of the Lord’s Bipartite Body: Scripture speaks of the \"Good\" and \"Bad\" as one body until the final separation."
+    ],
+    [
+     "p",
+     "Of the Promises and the Law: The tension between Grace and Works."
+    ],
+    [
+     "p",
+     "Of Species and Genus: A specific prophecy about a city (like Babylon) often refers to the \"genus\" of all worldly power."
+    ],
+    [
+     "p",
+     "Of Times: How numbers in the Bible (like 1,000 years) are symbolic, not literal."
+    ],
+    [
+     "p",
+     "Of Recapitulation: The Bible doesn't always tell stories in order; it often circles back to the same event from a different perspective."
+    ],
+    [
+     "p",
+     "Of the Devil and His Body: Just as Christ has a Body (the Church), the Devil has a \"Body\" of those who follow him."
+    ],
+    [
+     "h",
+     "Theological Magnitude: The Internalised Apocalypse"
+    ],
+    [
+     "p",
+     "Tyconius’s \"Correction and Perfection\" of the Latin mind was his shift toward Total Allegory."
+    ],
+    [
+     "p",
+     "Against Millenarianism: Before Tyconius, many Latins believed in a literal 1,000-year earthly kingdom of Christ. Tyconius \"perfected\" this by arguing that the 1,000 years represent the entire age of the Church."
+    ],
+    [
+     "p",
+     "The Neoplatonic Soul: By moving the \"Battle of Armageddon\" into the heart of the believer, he prepared the way for the Neoplatonic \"Ascent.\" The struggle is no longer against physical Romans or Barbarians, but against the \"darkness\" within the soul."
+    ],
+    [
+     "p",
+     "Tyconius is the reason Bonaventure can look at the world and see it as a \"Book\" of symbols."
+    ],
+    [
+     "p",
+     "Without Tyconius, the Latin West might have remained stuck in a literalist, historical reading of the Bible."
+    ],
+    [
+     "p",
+     "He provided the \"Rules of the Game\" that allowed the Victorines to see every detail of the Tabernacle or the Temple as a map of the human mind’s journey toward the Divine Light."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Tyconius is the \"Shadow Doctor\" of the Church. Though never canonized because of his schismatic status, his Rules were the standard textbook for every monk in Europe for 1,000 years. He proved that even a \"branch cut from the tree\" could still reflect the light of the sun."
+    ]
+   ],
+   "works": [
+    "tyconius-seven-rules"
+   ],
+   "dates": "fl. c. 380"
+  },
+  "rufinus": {
+   "key": "rufinus",
+   "name": "Tyrannius Rufinus",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "He was a monk, historian, and one of the most significant translators in the history of the Latin Church. Born in Aquileia (near modern Venice), he was a lifelong friend—and later the bitterest rival—of St. Jerome."
+    ],
+    [
+     "p",
+     "The Translator of the \"Golden Age\""
+    ],
+    [
+     "p",
+     "Rufinus spent decades in the East, living in Egypt among the Desert Fathers and in Jerusalem. He realized that the Latin world was intellectually impoverished compared to the Greek-speaking world, and he dedicated his life to bridging that gap."
+    ],
+    [
+     "p",
+     "The Latin Origen: Rufinus translated Origen’s De Principiis (On First Principles), the first systematic work of Christian theology. This introduced the West to the concept of the \"pre-existence of souls\" and the cosmic \"Return\" (Apokatastasis) that would later fascinate Eriugena."
+    ],
+    [
+     "p",
+     "The Historian: He translated and expanded Eusebius’s Ecclesiastical History, providing the Middle Ages with its primary record of the early Church's struggle and triumph."
+    ],
+    [
+     "p",
+     "The Cappadocian Connection: He brought the works of Basil the Great and Gregory of Nazianzus into Latin, ensuring that the \"Social Trinity\" and the \"Divine Light\" of the East informed the West."
+    ],
+    [
+     "h",
+     "Theological Magnitude: The \"Correction\" of the Creed"
+    ],
+    [
+     "p",
+     "Rufinus wrote the Commentarius in Symbolum Apostolorum (Commentary on the Apostles' Creed), which is one of the most important early explanations of the basic Christian faith."
+    ],
+    [
+     "p",
+     "The \"Hook\" Theory of Atonement: Rufinus proposed a famous (and very \"Bonaventurian\") metaphor for the Crucifixion: Christ's humanity was the \"bait\" on a hook, and His divinity was the \"hook\" itself. When the Devil tried to swallow the humanity of Christ in death, he was \"caught\" by the divinity."
+    ],
+    [
+     "p",
+     "The Descent into Hell: He was one of the first to provide a robust theological explanation for the phrase \"He descended into hell,\" viewing it as a cosmic victory of Light over the darkness of Hades."
+    ],
+    [
+     "h",
+     "The Conflict with Jerome: The \"Orgenist\" Controversy"
+    ],
+    [
+     "p",
+     "The magnitude of Rufinus is often defined by his tragic fallout with Jerome."
+    ],
+    [
+     "p",
+     "The Issue: Jerome, once an admirer of Origen, turned against him as a heretic. Rufinus remained a defender of Origen's brilliance, though he \"corrected\" some of Origen's more extreme views in his translations to make them safer for Latin ears."
+    ],
+    [
+     "p",
+     "The Result: Jerome attacked him with legendary vitriol (calling him a \"grunt\" and a \"scorpion\"), but Rufinus’s \"softened\" translations of Origen allowed Augustine and later Bonaventure to use Origen’s mystical insights without falling into heresy."
+    ],
+    [
+     "p",
+     "Rufinus is the \"hidden source\" of the Neoplatonic Ascent."
+    ],
+    [
+     "p",
+     "Without Rufinus, the Latin West would not have had a clear window into the Alexandrian School."
+    ],
+    [
+     "p",
+     "He provided the vocabulary for the \"Spiritual Senses\" of Scripture that the Victorines later turned into a science."
+    ],
+    [
+     "p",
+     "He ensured that the Latin tradition remained \"Universal\" (Catholica) by keeping it connected to the Greek mystical roots."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Rufinus represents the monk as an International Mediator. He proved that the \"Light\" of Christ is not confined to one language or culture. By translating the Greek giants, he provided the \"raw material\" that the Scholastics would later refine into the high systems of the 13th century."
+    ]
+   ],
+   "works": [
+    "rufinus-creed",
+    "rufinus-apol-jerome",
+    "rufinus-apol-anastasius"
+   ],
+   "dates": "c. 344 – 411"
+  },
+  "prosper": {
+   "key": "prosper",
+   "name": "Prosper of Aquitaine",
+   "group": "addenda",
+   "bio": [],
+   "works": [
+    "prosper-vocation",
+    "prosper-sentences-prosper",
+    "prosper-chronicon"
+   ],
+   "dates": "c. 390 – c. 455"
+  },
+  "gelasius": {
+   "key": "gelasius",
+   "name": "Gelasius I",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "He was the last of the \"Great African Popes\" and one of the most formidable legal minds of the late 5th century. While Augustine provided the internal architecture of the soul, Gelasius provided the External Architecture of Christendom."
+    ],
+    [
+     "p",
+     "He took the high Neoplatonic concepts of \"Order\" and \"Hierarchy\" and translated them into the first clear political theology of the West—a framework that would define the Holy Roman Empire and the world of the Victorines."
+    ],
+    [
+     "h",
+     "The African Architect in a Barbarian Rome"
+    ],
+    [
+     "p",
+     "Gelasius reigned (492–496) during a chaotic period. Rome was under the rule of the Ostrogothic King Theodoric, and the Church in the East (Constantinople) was in a state of schism."
+    ],
+    [
+     "p",
+     "The Defender of Tradition: He was the first to explicitly use the title \"Vicar of Christ.\" * The Liturgical Reformer: He is traditionally associated with the Gelasian Sacramentary, one of the earliest books of Roman liturgy. He understood that the \"Divine Light\" must be mediated through specific, beautiful rituals."
+    ],
+    [
+     "h",
+     "Theological Magnitude: The \"Two Swords\" (Duo Sunt)"
+    ],
+    [
+     "p",
+     "Gelasius’s most enduring contribution is a letter he wrote to the Byzantine Emperor Anastasius I in 494 AD. In it, he laid down the famous Gelasian Doctrine, which corrected the \"Caesaropapist\" tendency of Emperors to rule the Church."
+    ],
+    [
+     "p",
+     "\"There are two powers, August Emperor, by which this world is chiefly ruled: the sacred authority of the priesthood (auctoritas sacrata pontificum) and the royal power (regalis potestas).\""
+    ],
+    [
+     "p",
+     "Auctoritas vs. Potestas: In Roman law, Auctoritas was the moral and spiritual weight of truth, while Potestas was the legal power of the sword."
+    ],
+    [
+     "p",
+     "The Superiority of the Sacred: Gelasius argued that while the Emperor is supreme in worldly matters, the Priest is superior in spiritual matters because he must give an account for the Emperor’s soul at the Divine Judgment."
+    ],
+    [
+     "p",
+     "The Neoplatonic Hierarchy: This was not a call for rebellion, but for Order. Just as the soul should govern the body in a Neoplatonic system, Gelasius argued the Church should govern the \"soul\" of the Empire."
+    ],
+    [
+     "h",
+     "Key Theological Contributions"
+    ],
+    [
+     "p",
+     "The Suppression of Lupercalia: In a move of \"Moral Correction,\" he abolished the ancient, rowdy Roman festival of Lupercalia and replaced it with the Feast of the Purification of the Virgin Mary (Candlemas). This turned a pagan \"purification\" into a Christian \"Light\" festival."
+    ],
+    [
+     "p",
+     "The Gelasian Decree: He provided one of the first official lists of \"Canonical\" versus \"Apocryphal\" books. Like Jerome, he wanted to ensure the \"Ladder of Knowledge\" was built on solid ground."
+    ],
+    [
+     "p",
+     "The Rejection of Mono-Energism: He fought against Eastern heresies that tried to blur the distinction between Christ’s humanity and divinity, protecting the \"Two Natures\" established at Chalcedon."
+    ],
+    [
+     "p",
+     "Pope Gelasius I is the reason to live in a world where the Church had a \"Domestic Constitution.\""
+    ],
+    [
+     "p",
+     "He took the \"Hierarchy\" of the heavens and made it a legal reality on earth."
+    ],
+    [
+     "p",
+     "He ensured that the \"Imperial\" structure of the Spanish or Byzantine empires (which you are currently comparing) had a theological counter-weight."
+    ],
+    [
+     "p",
+     "Without Gelasius, the \"Divine Order\" would have remained an abstract philosophy; he made it a functioning government."
+    ]
+   ],
+   "works": [
+    "gelasius-main",
+    "gelasius-gel-fragments",
+    "gelasius-gel-anathema",
+    "gelasius-gel-andromachus",
+    "gelasius-gel-pelagian"
+   ],
+   "dates": "died 496"
+  },
+  "fulgentius": {
+   "key": "fulgentius",
+   "name": "Fulgentius of Ruspe",
+   "group": "addenda",
+   "bio": [],
+   "works": [
+    "fulgentius-ful-trinity",
+    "fulgentius-ful-monimus",
+    "fulgentius-ful-thrasamund",
+    "fulgentius-ful-arians",
+    "fulgentius-ful-faith",
+    "fulgentius-ful-remission",
+    "fulgentius-ful-truth",
+    "fulgentius-ful-letters",
+    "fulgentius-fastidiosus"
+   ],
+   "dates": "462 – 527"
+  },
+  "caesarius": {
+   "key": "caesarius",
+   "name": "Caesarius of Arles",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "He was the Bishop of Arles for forty years and the most influential churchman in Merovingian Gaul. If Bonaventure is the \"Seraphic Doctor\" of the heights, Caesarius was the \"Apostle of the Plain Style.\" Caesarius is the \"Moral Correction.\" He took the high Neoplatonic metaphysics of Augustine and the legal structures of the Popes and translated them into a \"Domestic Constitution\" for the common people, ensuring that the \"Light of Truth\" reached the peasant and the monk alike."
+    ],
+    [
+     "h",
+     "The Monk on the Bishop’s Throne"
+    ],
+    [
+     "p",
+     "Caesarius was trained at the famous Monastery of Lérins (the same school as Vincent of Lérins). He brought the rigor of the island monks to the city of Arles, which was then a crucial \"hinge\" between the falling Roman world and the rising Germanic kingdoms."
+    ],
+    [
+     "p",
+     "The Great Organizer: He presided over numerous local councils, most importantly the Second Council of Orange (529 AD)."
+    ],
+    [
+     "p",
+     "The Ransom of Captives: He famously sold the silver ornaments of his church to buy back prisoners of war, arguing that \"the living temples of God\" were more precious than metal."
+    ],
+    [
+     "h",
+     "Theological Magnitude: The Victory of Grace"
+    ],
+    [
+     "p",
+     "Caesarius’s greatest contribution to the Latin West was the Final Perfection of Augustinianism at the Council of Orange."
+    ],
+    [
+     "p",
+     "The End of \"Semi-Pelagianism\": He successfully argued that even the \"desire to believe\" is a gift of the Holy Spirit. He corrected those who thought man could take the first step toward God."
+    ],
+    [
+     "p",
+     "The Rejection of \"Irresistible\" Evil: While he fought for Grace, he also rejected the idea that God predestines anyone to evil. He established the balanced \"Catholic Augustinianism\" that would later define the Carolingian and Scholastic eras."
+    ],
+    [
+     "h",
+     "Key Theological and Practical Contributions"
+    ],
+    [
+     "p",
+     "The \"Sermon for the People\": Caesarius is the father of the popular sermon. He forbid long, abstract lectures and insisted on short, vivid preaching. He would even lock the church doors to make sure people stayed for the Gospel!"
+    ],
+    [
+     "p",
+     "The \"Rule for Nuns\" (Regula virginum): He wrote the first specific rule of life for women in the West. He understood that \"Order\" (Hierarchy) was necessary for spiritual freedom, a concept that heavily influenced later monastic structures."
+    ],
+    [
+     "p",
+     "Compendium of Augustine: He was a master of the \"Cut and Paste\" method. He compiled anthologies of Augustine’s works, ensuring that the \"Light\" was preserved even as the libraries of the ancient world were being burned."
+    ],
+    [
+     "h",
+     "The \"Domestic Constitution\": Faith in the Household"
+    ],
+    [
+     "p",
+     "Caesarius was obsessed with the \"Priesthood of the Laity.\" * He taught that the home should be a \"little church.\""
+    ],
+    [
+     "p",
+     "He encouraged laypeople to memorize the Psalms and to discuss the Sunday sermon at the dinner table."
+    ],
+    [
+     "p",
+     "He sought to replace the \"darkness\" of lingering pagan superstitions (like astrology and charms) with the \"Light\" of the Christian Creed."
+    ],
+    [
+     "p",
+     "Caesarius of Arles is the bridge that carried Augustine into the Middle Ages."
+    ],
+    [
+     "p",
+     "He is the reason the \"Hebraic Truth\" of Jerome and the \"Unity\" of Optatus survived the collapse of the Roman administration in Gaul."
+    ],
+    [
+     "p",
+     "He turned the abstract \"Divine Order\" into a social reality, creating a Christian culture that could withstand the \"Barbarian\" shift."
+    ],
+    [
+     "p",
+     "Caesarius proved that the \"restless heart\" is not just for the philosopher in his study, but for the farmer in the field. He made the \"Ascent to God\" accessible to everyone. Without the legal and moral foundation laid by Caesarius at the Council of Orange, the theological systems of Alcuin or Bonaventure would have had no cultural soil in which to grow."
+    ]
+   ],
+   "works": [
+    "caesarius-orange"
+   ],
+   "dates": "470 – 542"
+  },
+  "gregory": {
+   "key": "gregory",
+   "name": "Gregory the Great",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "Pope Gregory I was the \"Architect of the Medieval Mind.\" While Augustine provided the philosophical foundation, Gregory provided the Psychological and Liturgical Reality."
+    ],
+    [
+     "p",
+     "Gregory took the high Neoplatonism of the earlier Fathers and \"perfected\" it into a practical system of contemplation and action that would guide every monk and king for a thousand years."
+    ],
+    [
+     "h",
+     "The Consul of God"
+    ],
+    [
+     "p",
+     "Gregory was born into the Roman aristocracy and served as the Prefect of Rome before selling his vast estates to found monasteries. He was the first monk to be elected Pope, and he never stopped being a monk at heart."
+    ],
+    [
+     "p",
+     "The Bridge between Worlds: He reigned (590–604) as the Roman Empire was collapsing and the \"Barbarian\" world was rising. He was the one who negotiated with the Lombards, fed the starving city of Rome, and sent Augustine of Canterbury to convert the English."
+    ],
+    [
+     "p",
+     "The Servant of the Servants: He was the first to use the title Servus Servorum Dei (Servant of the Servants of God), a direct \"Correction\" to the pride of the Imperial court in Constantinople."
+    ],
+    [
+     "h",
+     "Theological Magnitude: The \"Moral\" Sense of Scripture"
+    ],
+    [
+     "p",
+     "Gregory’s greatest contribution to your system was his work Moralia in Job. This was the textbook of the Middle Ages for \"Applied Neoplatonism.\""
+    ],
+    [
+     "p",
+     "The Architecture of the Soul: He mapped the human heart with terrifying precision. He identified the Seven Deadly Sins (rooting them in Pride), showing how the soul \"descends\" into multiplicity and \"ascends\" back to the One through penance."
+    ],
+    [
+     "p",
+     "The \"Compunction\" of the Heart: Gregory taught that the \"Restless Heart\" of Augustine finds its peace through Compunctio—a \"piercing\" of the soul by the Light of God that leads to both tears of sorrow and tears of joy."
+    ],
+    [
+     "p",
+     "Action vs. Contemplation: He famously balanced the \"Life of Leah\" (Action) and the \"Life of Rachel\" (Contemplation). He argued that the true leader must be a \"Contemplative in Action,\" reaching the heights of the \"Divine Darkness\" only to return and serve the needs of the neighbor."
+    ],
+    [
+     "h",
+     "Key Theological and Liturgical Contributions"
+    ],
+    [
+     "p",
+     "Gregorian Chant: While the specific music evolved later, he standardized the Roman Liturgy and the \"Plainchant\" that bears his name. He understood that the \"Divine Order\" is best expressed through the harmony of the voice."
+    ],
+    [
+     "p",
+     "The Dialogues: He wrote the lives of the Italian saints (most notably St. Benedict). This provided the West with its \"Hagiographic Constitution,\" proving that the \"Light\" was still active in the world through miracles and holy lives."
+    ],
+    [
+     "p",
+     "The Pastoral Rule (Regula Pastoralis): This was the \"Domestic Constitution\" for bishops. It taught that the leader must be a \"physician of souls,\" adapting the medicine of the Word to the specific needs of each individual."
+    ],
+    [
+     "p",
+     "Gregory the Great is the reason Bede, Alcuin, and Bonaventure had a \"language of the heart.\""
+    ],
+    [
+     "p",
+     "He \"Latinized\" the Dionysian Hierarchies before Dionysius was even translated, speaking of the angels as the \"Court of the Great King.\""
+    ],
+    [
+     "p",
+     "He turned the \"Exemplarism\" of the Neoplatonists into a moral reality: if everything in the world is a sign of God, then every event in our lives is a \"word\" from God."
+    ],
+    [
+     "p",
+     "Without Gregory, the Middle Ages would have been a dry intellectual exercise; he gave it its soul."
+    ],
+    [
+     "p",
+     "Gregory proved that the \"Unity\" of the Church (as defended by Optatus) and the \"Grace\" of the Church (as defended by Prosper) were best preserved through Humility."
+    ]
+   ],
+   "works": [
+    "gregory-moralia",
+    "gregory-pastoral",
+    "gregory-dialogues",
+    "gregory-register"
+   ],
+   "dates": "c. 540 – 604"
+  },
+  "isidore": {
+   "key": "isidore",
+   "name": "Isidore of Seville",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "St. Isidore of Seville was the last of the Latin Fathers and the \"Schoolmaster of the Middle Ages.\" While Gregory the Great provided the soul of the medieval world, Isidore provided its Library."
+    ],
+    [
+     "p",
+     "Isidore is the \"Universal Cataloger.\" He realized that the classical world was ending and the Roman library was burning, so he spent his life gathering every fragment of human and divine knowledge into a single, structured system—the Etymologies—"
+    ],
+    [
+     "h",
+     "The African in the Visigothic Court"
+    ],
+    [
+     "p",
+     "Isidore’s family fled North Africa during the Vandal invasions and settled in Spain. He succeeded his brother, Leander, as Archbishop of Seville during the reign of the Visigothic kings."
+    ],
+    [
+     "p",
+     "The Conversion of Spain: He was instrumental in the final conversion of the Visigoths from Arianism to the Nicene Faith at the Councils of Toledo."
+    ],
+    [
+     "p",
+     "The Legislator of the West: He helped draft the Visigothic Code, a monumental legal structure that combined Roman law with Germanic custom—a direct ancestor to the Spanish legal systems you are currently studying."
+    ],
+    [
+     "p",
+     "Isidore’s masterpiece, the Etymologiae (Etymologies), was the world's first Christian encyclopedia. His theological method was based on the Neoplatonic idea that to know the name of a thing is to know its essence."
+    ],
+    [
+     "p",
+     "Etymology as Theology: He argued that by tracing a word back to its origin (origo), one could find the \"Divine Idea\" behind it. This is the Exemplarism of Bonaventure in its most basic, linguistic form."
+    ],
+    [
+     "p",
+     "The \"Two Books\": Like the Victorines later, Isidore believed that God wrote two books: Scripture and Nature. By categorizing everything from the stars to the parts of a ship, he showed that all creation is a \"ladder\" leading back to the Creator."
+    ],
+    [
+     "p",
+     "The Master of the Sententiae: He wrote the first systematic collection of \"Sentences\" (Libri tres sententiarum), which provided the Middle Ages with a \"Domestic Constitution\" for doctrine, pulling from Augustine and Gregory."
+    ],
+    [
+     "h",
+     "Key Theological and Legal Contributions"
+    ],
+    [
+     "p",
+     "The Hispana Collection: He compiled the definitive collection of Church canons and laws. This provided the \"Ecclesiastical Constitution\" for the Spanish Empire, ensuring that the Church remained the \"Soul\" of the State."
+    ],
+    [
+     "p",
+     "The Defence of the Jews: While he sought their conversion, he famously opposed the forced baptisms ordered by King Sisebut, arguing that \"faith is a matter of the will, not of force\"—a crucial \"Correction\" for his time."
+    ],
+    [
+     "p",
+     "The Synonyma: A deeply mystical work written as a dialogue between \"Man\" and \"Reason.\" It provided the medieval world with a vocabulary for the Interior Life, focusing on the struggle of the \"Restless Heart\" to find peace in the Divine Light."
+    ],
+    [
+     "p",
+     "Isidore of Seville is the \"Missing Link\" between the Patristic Age and the Scholastic Age."
+    ],
+    [
+     "p",
+     "He saved the \"Hebraic Truth\" of Jerome by preserving the Hebrew meanings in his encyclopedia."
+    ],
+    [
+     "p",
+     "He saved the \"Two Powers\" of Gelasius by applying them to the Visigothic kingship."
+    ],
+    [
+     "p",
+     "Without Isidore, Bede would have had no textbooks, and Bonaventure would have had no \"Mirror of Creation\" to look into."
+    ],
+    [
+     "p",
+     "He proved that the \"Divine Order\" is found in the Word—both the Word made Flesh and the words we use to describe the world."
+    ],
+    [
+     "p",
+     "Isidore was declared a Doctor of the Church in 1722. Because of his work in categorizing and indexing all human knowledge, he is often considered the patron saint of the Internet and Encyclopedists. He represents the ideal of the \"Sanctified Scholar\" who views the organization of data as a form of worship."
+    ]
+   ],
+   "works": [
+    "isidore-sentences",
+    "isidore-offices",
+    "isidore-faith-jews",
+    "isidore-mystical",
+    "isidore-nature",
+    "isidore-differences",
+    "isidore-synonyma",
+    "isidore-monks",
+    "isidore-allegories",
+    "isidore-fathers",
+    "isidore-illustrious",
+    "isidore-etymologies"
+   ],
+   "dates": "c. 560 – 636"
+  },
+  "ildefonsus": {
+   "key": "ildefonsus",
+   "name": "Ildefonsus of Toledo",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "St. Ildefonsus was the Archbishop of Toledo and the spiritual successor to Isidore of Seville. If Isidore was the \"Schoolmaster\" who provided the library of the West, Ildefonsus was the \"Architect of the Heavenly Court.\""
+    ],
+    [
+     "p",
+     "Ildefonsus is the \"Marian Perfection.\" He took the Christology of the earlier Fathers and \"perfected\" the Latin devotion to the Theotokos, ensuring that the Mother of God was seen as the essential \"Ladder\" by which the Divine Light descended into the world and by which the soul ascends back to the One."
+    ],
+    [
+     "h",
+     "The Monk-Primate of the Visigothic Kingdom"
+    ],
+    [
+     "p",
+     "Ildefonsus was a disciple of Isidore and a monk of the monastery of Agali before being elevated to the Primatial See of Toledo (657–667). He lived during the \"Golden Age\" of the Visigothic Church, a time of intense legal and liturgical development in Spain."
+    ],
+    [
+     "p",
+     "The Vision of the Chasuble: According to tradition, the Virgin Mary appeared to him in the Cathedral of Toledo to thank him for his defense of her honor, gifting him a miraculous vestment (chasuble). This established Toledo as a \"Sacred Center\" of the Spanish Empire."
+    ],
+    [
+     "p",
+     "The Legislator of the Liturgy: He was a key figure in the Councils of Toledo, which shaped the Lex Visigothorum—the very legal codes you are comparing to the Byzantine structures."
+    ],
+    [
+     "h",
+     "Theological Magnitude: The Perpetual Virginity"
+    ],
+    [
+     "p",
+     "Ildefonsus’s masterpiece is De virginitate perpetua sanctae Mariae. This was not just a devotional book; it was a rigorous theological defense against those who sought to \"diminish\" the purity of the Incarnation."
+    ],
+    [
+     "p",
+     "The \"Gate of Light\": Following the Neoplatonic imagery of the \"Closed Gate\" (Ezekiel 44), Ildefonsus argued that Mary is the \"Threshold\" where the Infinite met the Finite."
+    ],
+    [
+     "p",
+     "The Correction of the Heart: He argued that true theology must begin with a \"Pure Heart.\" To deny the perpetual virginity was, for him, to deny the absolute transcendence and \"Otherness\" of God’s entrance into history."
+    ],
+    [
+     "p",
+     "The Servant of the Handmaid: He popularized the concept of being a \"Slave of Mary\" (Servus Mariae), a form of spiritual \"Domestic Constitution\" where the believer submits their will to the Mother to better serve the Son."
+    ],
+    [
+     "h",
+     "Key Theological and Legal Contributions"
+    ],
+    [
+     "p",
+     "The De viris illustribus: Continuing the work of Jerome and Isidore, he wrote biographies of famous churchmen. He understood that the \"Divine Order\" is preserved through a Chain of Witnesses—a spiritual genealogy that mirrors the imperial successions of Rome and Byzantium."
+    ],
+    [
+     "p",
+     "The De cognitione baptismi: A massive work on the sacraments of initiation. He viewed Baptism as the \"First Step\" of the Neoplatonic ascent, where the soul is \"Re-Formed\" into the Image of Christ."
+    ],
+    [
+     "p",
+     "The Synthesis of Law and Spirit: He helped ensure that the Visigothic legal system was not merely secular but was rooted in the \"Sacred Authority\" of Gelasius, viewing the King as the \"Defender of the Altar.\""
+    ],
+    [
+     "p",
+     "Ildefonsus of Toledo is the bridge between the Late Antique and the Medieval Spanish identity."
+    ],
+    [
+     "p",
+     "He took the \"Hierarchy\" of Dionysius and gave it a \"Queen\" at the center of the heavenly court."
+    ],
+    [
+     "p",
+     "He provided the \"Legal Stability\" that allowed the Spanish Church to survive the coming Umayyad conquest just decades after his death."
+    ],
+    [
+     "p",
+     "Without Ildefonsus, the later Franciscan and Bonaventurian devotion to the \"Immaculate\" mysteries would have lacked its primary Latin foundation."
+    ],
+    [
+     "p",
+     "Ildefonsus is the patron saint of Toledo and remains the most beloved figure of the Mozarabic (Old Spanish) tradition. He proved that the \"restless heart\" finds its most perfect \"Home\" in the womb of the Church, modeled by the Virgin."
+    ]
+   ],
+   "works": [
+    "ildefonsus-virginity",
+    "ildefonsus-baptism-ild",
+    "ildefonsus-illustrious-ild",
+    "ildefonsus-time"
+   ],
+   "dates": "c. 607 – 667"
+  },
+  "paschasius": {
+   "key": "paschasius",
+   "name": "Paschasius Radbertus",
+   "group": "addenda",
+   "bio": [
+    [
+     "p",
+     "He was the Abbot of Corbie and a central figure of the Carolingian Renaissance. If Bede was the \"Great Preserver\" of the library, Paschasius was the \"Architect of the Altar.\" Paschasius is the \"Eucharistic Realist.\" He took the high Neoplatonic \"Sign\" theology of Augustine and \"perfected\" it into a rigorous, literal defense of the Real Presence, ensuring that the \"Divine Light\" was not just a metaphor, but a physical substance to be consumed."
+    ],
+    [
+     "h",
+     "The Scholar of the Carolingian Court"
+    ],
+    [
+     "p",
+     "Paschasius was an orphan raised by nuns and later a monk at Corbie under Adalard, a cousin of Charlemagne. He was a master of the \"Three Tongues\" (Latin, Greek, and some Hebrew), following the philological tradition of Jerome."
+    ],
+    [
+     "p",
+     "The Teacher of Saints: He was the mentor to many of the great minds of the 9th century, including Odo of Cluny."
+    ],
+    [
+     "p",
+     "The Defender of the Virgin: Like Ildefonsus of Toledo, he wrote a major defense of the Perpetual Virginity of Mary (De partu Virginis), viewing her purity as the necessary \"Mirror\" for the Incarnation."
+    ],
+    [
+     "h",
+     "Theological Magnitude: De Corpore et Sanguine Domini"
+    ],
+    [
+     "p",
+     "In 831 AD, Paschasius wrote the first systematic treatise in the history of the Church specifically on the Eucharist. This work created a \"Correction\" that defined Western theology for a millennium."
+    ],
+    [
+     "p",
+     "Identity of the Flesh: He argued that the bread and wine on the altar are identical to the flesh and blood of Christ born of Mary and crucified on the Cross. This was a move away from the more \"symbolic\" or \"spiritual\" language of some earlier Augustinians."
+    ],
+    [
+     "p",
+     "The Mystery of the Senses: He utilized Neoplatonic logic to explain how the \"Substance\" can change while the \"Appearance\" (the accidents) remains. This provided the \"Metaphysical Skeleton\" that the Scholastics—including Aquinas and Bonaventure—would later flesh out."
+    ],
+    [
+     "p",
+     "The Eucharistic \"Domestic Constitution\": He argued that the Eucharist is the \"Bond of Peace\" that holds the Carolingian Empire together. Without the shared Body of Christ, the \"Two Powers\" of Gelasius would have no common center."
+    ],
+    [
+     "h",
+     "The Great Debate: Radbertus vs. Ratramnus"
+    ],
+    [
+     "p",
+     "Paschasius’s realism was challenged by his own monk, Ratramnus of Corbie, who favored a more \"Symbolic-Spiritual\" reading of Augustine."
+    ],
+    [
+     "p",
+     "The Realist Victory: While the debate lasted centuries, the \"Realism\" of Paschasius became the official path of the Latin Church."
+    ],
+    [
+     "p",
+     "The Correction of \"Symbolism\": Paschasius feared that if the Eucharist was \"only a symbol,\" the \"Restless Heart\" would never truly be united to the One. He insisted on a Physical Union to match the spiritual ascent."
+    ],
+    [
+     "h",
+     "Key Theological Contributions"
+    ],
+    [
+     "p",
+     "Commentary on Matthew: His massive commentary was a staple of medieval libraries. He focused on the \"Hebraic Truth,\" using his knowledge of the original context to illuminate the Gospel."
+    ],
+    [
+     "p",
+     "The Epitaphium Arsenii: A unique work of \"Political Theology\" written as a biography of his mentor Adalard. It serves as a critique of the Carolingian court, using the \"Two Powers\" doctrine to remind the Emperors of their moral limits."
+    ],
+    [
+     "p",
+     "Paschasius Radbertus is the reason Bonaventure can speak of the Eucharist as the \"Center of the World.\""
+    ],
+    [
+     "p",
+     "He took the \"Hierarchy\" of the heavens and brought it down to the bread on the altar."
+    ],
+    [
+     "p",
+     "He provided the \"Sacramental Stability\" that allowed the \"Domestic Constitution\" of the household to be rooted in a physical reality."
+    ],
+    [
+     "p",
+     "Without Paschasius, the \"mystical ascent\" would have remained in the clouds; he anchored the \"Light\" in the Matter of creation."
+    ],
+    [
+     "h",
+     "Legacy"
+    ],
+    [
+     "p",
+     "Paschasius was canonized in 1073. He represents the ideal of the \"Scholastic Abbot\"—one who governs with a firm hand, writes with a sharp pen, and prays with a heart fixed on the \"Real Presence\" of his Lord."
+    ]
+   ],
+   "works": [
+    "paschasius-body-blood",
+    "paschasius-fsc",
+    "paschasius-partu"
+   ],
+   "dates": "c. 785 – c. 865"
+  }
+ }
+}
